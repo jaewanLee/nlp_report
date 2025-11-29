@@ -1,0 +1,3065 @@
+============================================================
+Bias Analysis Summary
+============================================================
+
+Analysis Date: 2025-11-29 09:07:20
+Total Bias Words Found: 436
+
+Top Bias Words:
+------------------------------------------------------------
+1. nobody
+   Bias: → Contradiction (strength: 0.661)
+   Score: 5.140, p-value: 0.0000
+   Frequency: 2380
+   Pattern: nobody → Contradiction (99.45%)
+
+2. sleeping
+   Bias: → Contradiction (strength: 0.438)
+   Score: 3.963, p-value: 0.0000
+   Frequency: 8538
+   Pattern: sleeping → Contradiction (77.13%)
+
+3. cats
+   Bias: → Contradiction (strength: 0.582)
+   Score: 3.929, p-value: 0.0000
+   Frequency: 853
+   Pattern: cats → Contradiction (91.56%)
+
+4. cat
+   Bias: → Contradiction (strength: 0.455)
+   Score: 3.684, p-value: 0.0000
+   Frequency: 3263
+   Pattern: cat → Contradiction (78.88%)
+
+5. tv
+   Bias: → Contradiction (strength: 0.467)
+   Score: 3.534, p-value: 0.0000
+   Frequency: 1934
+   Pattern: tv → Contradiction (80.04%)
+
+6. nothing
+   Bias: → Contradiction (strength: 0.543)
+   Score: 3.514, p-value: 0.0000
+   Frequency: 642
+   Pattern: nothing → Contradiction (87.69%)
+
+7. vacation
+   Bias: → Neutral (strength: 0.532)
+   Score: 3.475, p-value: 0.0000
+   Frequency: 682
+   Pattern: vacation → Neutral (86.51%)
+
+8. winning
+   Bias: → Neutral (strength: 0.518)
+   Score: 3.439, p-value: 0.0000
+   Frequency: 768
+   Pattern: winning → Neutral (85.03%)
+
+9. date
+   Bias: → Neutral (strength: 0.530)
+   Score: 3.377, p-value: 0.0000
+   Frequency: 583
+   Pattern: date → Neutral (86.28%)
+
+10. championship
+   Bias: → Neutral (strength: 0.561)
+   Score: 3.352, p-value: 0.0000
+   Frequency: 394
+   Pattern: championship → Neutral (89.34%)
+
+11. favorite
+   Bias: → Neutral (strength: 0.498)
+   Score: 3.337, p-value: 0.0000
+   Frequency: 810
+   Pattern: favorite → Neutral (83.09%)
+
+12. joyously
+   Bias: → Neutral (strength: 0.634)
+   Score: 3.305, p-value: 0.0000
+   Frequency: 182
+   Pattern: joyously → Neutral (96.70%)
+
+13. siblings
+   Bias: → Neutral (strength: 0.578)
+   Score: 3.302, p-value: 0.0000
+   Frequency: 302
+   Pattern: siblings → Neutral (91.06%)
+
+14. anything
+   Bias: → Contradiction (strength: 0.554)
+   Score: 3.217, p-value: 0.0000
+   Frequency: 330
+   Pattern: anything → Contradiction (88.79%)
+
+15. impress
+   Bias: → Neutral (strength: 0.608)
+   Score: 3.186, p-value: 0.0000
+   Frequency: 187
+   Pattern: impress → Neutral (94.12%)
+
+16. mars
+   Bias: → Contradiction (strength: 0.627)
+   Score: 3.154, p-value: 0.0000
+   Frequency: 152
+   Pattern: mars → Contradiction (96.05%)
+
+17. naked
+   Bias: → Contradiction (strength: 0.440)
+   Score: 3.151, p-value: 0.0000
+   Frequency: 1292
+   Pattern: naked → Contradiction (77.32%)
+
+18. brothers
+   Bias: → Neutral (strength: 0.493)
+   Score: 3.150, p-value: 0.0000
+   Frequency: 596
+   Pattern: brothers → Neutral (82.55%)
+
+19. sad
+   Bias: → Neutral (strength: 0.433)
+   Score: 3.145, p-value: 0.0000
+   Frequency: 1436
+   Pattern: sad → Neutral (76.53%)
+
+20. owner
+   Bias: → Neutral (strength: 0.434)
+   Score: 3.129, p-value: 0.0000
+   Frequency: 1354
+   Pattern: owner → Neutral (76.66%)
+
+21. frowning
+   Bias: → Contradiction (strength: 0.537)
+   Score: 3.066, p-value: 0.0000
+   Frequency: 301
+   Pattern: frowning → Contradiction (87.04%)
+
+22. sisters
+   Bias: → Neutral (strength: 0.477)
+   Score: 3.002, p-value: 0.0000
+   Frequency: 537
+   Pattern: sisters → Neutral (81.01%)
+
+23. quietly
+   Bias: → Contradiction (strength: 0.492)
+   Score: 2.925, p-value: 0.0000
+   Frequency: 379
+   Pattern: quietly → Contradiction (82.59%)
+
+24. least
+   Bias: → Entailment (strength: 0.466)
+   Score: 2.888, p-value: 0.0000
+   Frequency: 490
+   Pattern: least → Entailment (80.00%)
+
+25. moon
+   Bias: → Contradiction (strength: 0.468)
+   Score: 2.866, p-value: 0.0000
+   Frequency: 454
+   Pattern: moon → Contradiction (80.18%)
+
+26. paid
+   Bias: → Neutral (strength: 0.562)
+   Score: 2.865, p-value: 0.0000
+   Frequency: 162
+   Pattern: paid → Neutral (89.51%)
+
+27. silent
+   Bias: → Contradiction (strength: 0.576)
+   Score: 2.861, p-value: 0.0000
+   Frequency: 143
+   Pattern: silent → Contradiction (90.91%)
+
+28. charity
+   Bias: → Neutral (strength: 0.525)
+   Score: 2.846, p-value: 0.0000
+   Frequency: 225
+   Pattern: charity → Neutral (85.78%)
+
+29. famous
+   Bias: → Neutral (strength: 0.476)
+   Score: 2.833, p-value: 0.0000
+   Frequency: 382
+   Pattern: famous → Neutral (80.89%)
+
+30. alll
+   Bias: → Contradiction (strength: 0.667)
+   Score: 2.822, p-value: 0.0000
+   Frequency: 68
+   Pattern: alll → Contradiction (100.00%)
+
+31. mashed
+   Bias: → Contradiction (strength: 0.607)
+   Score: 2.799, p-value: 0.0000
+   Frequency: 100
+   Pattern: mashed → Contradiction (94.00%)
+
+32. husband
+   Bias: → Neutral (strength: 0.418)
+   Score: 2.723, p-value: 0.0000
+   Frequency: 677
+   Pattern: husband → Neutral (75.04%)
+
+33. win
+   Bias: → Neutral (strength: 0.412)
+   Score: 2.703, p-value: 0.0000
+   Frequency: 705
+   Pattern: win → Neutral (74.47%)
+
+34. aliens
+   Bias: → Contradiction (strength: 0.585)
+   Score: 2.688, p-value: 0.0000
+   Frequency: 98
+   Pattern: aliens → Contradiction (91.84%)
+
+35. best
+   Bias: → Neutral (strength: 0.428)
+   Score: 2.669, p-value: 0.0000
+   Frequency: 513
+   Pattern: best → Neutral (76.02%)
+
+36. belongs
+   Bias: → Neutral (strength: 0.570)
+   Score: 2.648, p-value: 0.0000
+   Frequency: 103
+   Pattern: belongs → Neutral (90.29%)
+
+37. final
+   Bias: → Neutral (strength: 0.504)
+   Score: 2.648, p-value: 0.0000
+   Frequency: 190
+   Pattern: final → Neutral (83.68%)
+
+38. july
+   Bias: → Neutral (strength: 0.497)
+   Score: 2.637, p-value: 0.0000
+   Frequency: 200
+   Pattern: july → Neutral (83.00%)
+
+39. goldfish
+   Bias: → Contradiction (strength: 0.543)
+   Score: 2.607, p-value: 0.0000
+   Frequency: 121
+   Pattern: goldfish → Contradiction (87.60%)
+
+40. related
+   Bias: → Neutral (strength: 0.474)
+   Score: 2.605, p-value: 0.0000
+   Frequency: 243
+   Pattern: related → Neutral (80.66%)
+
+41. boyfriend
+   Bias: → Neutral (strength: 0.480)
+   Score: 2.599, p-value: 0.0000
+   Frequency: 224
+   Pattern: boyfriend → Neutral (81.25%)
+
+42. silently
+   Bias: → Contradiction (strength: 0.524)
+   Score: 2.565, p-value: 0.0000
+   Frequency: 133
+   Pattern: silently → Contradiction (85.71%)
+
+43. napping
+   Bias: → Contradiction (strength: 0.422)
+   Score: 2.554, p-value: 0.0000
+   Frequency: 425
+   Pattern: napping → Contradiction (75.53%)
+
+44. upcoming
+   Bias: → Neutral (strength: 0.486)
+   Score: 2.550, p-value: 0.0000
+   Frequency: 188
+   Pattern: upcoming → Neutral (81.91%)
+
+45. jacks
+   Bias: → Contradiction (strength: 0.510)
+   Score: 2.501, p-value: 0.0000
+   Frequency: 134
+   Pattern: jacks → Contradiction (84.33%)
+
+46. any
+   Bias: → Contradiction (strength: 0.413)
+   Score: 2.486, p-value: 0.0000
+   Frequency: 407
+   Pattern: any → Contradiction (74.69%)
+
+47. loves
+   Bias: → Neutral (strength: 0.432)
+   Score: 2.474, p-value: 0.0000
+   Frequency: 306
+   Pattern: loves → Neutral (76.47%)
+
+48. anniversary
+   Bias: → Neutral (strength: 0.552)
+   Score: 2.473, p-value: 0.0000
+   Frequency: 87
+   Pattern: anniversary → Neutral (88.51%)
+
+49. honeymoon
+   Bias: → Neutral (strength: 0.573)
+   Score: 2.473, p-value: 0.0000
+   Frequency: 74
+   Pattern: honeymoon → Neutral (90.54%)
+
+50. movies
+   Bias: → Contradiction (strength: 0.479)
+   Score: 2.468, p-value: 0.0000
+   Frequency: 171
+   Pattern: movies → Contradiction (81.29%)
+
+51. xbox
+   Bias: → Contradiction (strength: 0.612)
+   Score: 2.464, p-value: 0.0000
+   Frequency: 55
+   Pattern: xbox → Contradiction (94.55%)
+
+52. plans
+   Bias: → Neutral (strength: 0.497)
+   Score: 2.441, p-value: 0.0000
+   Frequency: 135
+   Pattern: plans → Neutral (82.96%)
+
+53. important
+   Bias: → Neutral (strength: 0.438)
+   Score: 2.431, p-value: 0.0000
+   Frequency: 257
+   Pattern: important → Neutral (77.04%)
+
+54. owns
+   Bias: → Neutral (strength: 0.477)
+   Score: 2.397, p-value: 0.0000
+   Frequency: 152
+   Pattern: owns → Neutral (80.92%)
+
+55. expert
+   Bias: → Neutral (strength: 0.574)
+   Score: 2.394, p-value: 0.0000
+   Frequency: 64
+   Pattern: expert → Neutral (90.62%)
+
+56. alien
+   Bias: → Contradiction (strength: 0.521)
+   Score: 2.382, p-value: 0.0000
+   Frequency: 96
+   Pattern: alien → Contradiction (85.42%)
+
+57. dating
+   Bias: → Neutral (strength: 0.563)
+   Score: 2.375, p-value: 0.0000
+   Frequency: 67
+   Pattern: dating → Neutral (89.55%)
+
+58. playoff
+   Bias: → Neutral (strength: 0.667)
+   Score: 2.353, p-value: 0.0000
+   Frequency: 33
+   Pattern: playoff → Neutral (100.00%)
+
+59. motel
+   Bias: → Contradiction (strength: 0.577)
+   Score: 2.334, p-value: 0.0000
+   Frequency: 56
+   Pattern: motel → Contradiction (91.07%)
+
+60. joke
+   Bias: → Neutral (strength: 0.438)
+   Score: 2.334, p-value: 0.0000
+   Frequency: 205
+   Pattern: joke → Neutral (77.07%)
+
+61. mute
+   Bias: → Contradiction (strength: 0.640)
+   Score: 2.326, p-value: 0.0000
+   Frequency: 37
+   Pattern: mute → Contradiction (97.30%)
+
+62. 4th
+   Bias: → Neutral (strength: 0.490)
+   Score: 2.322, p-value: 0.0000
+   Frequency: 113
+   Pattern: 4th → Neutral (82.30%)
+
+63. bought
+   Bias: → Neutral (strength: 0.422)
+   Score: 2.284, p-value: 0.0000
+   Frequency: 224
+   Pattern: bought → Neutral (75.45%)
+
+64. silence
+   Bias: → Contradiction (strength: 0.504)
+   Score: 2.282, p-value: 0.0000
+   Frequency: 92
+   Pattern: silence → Contradiction (83.70%)
+
+65. cousins
+   Bias: → Neutral (strength: 0.638)
+   Score: 2.268, p-value: 0.0000
+   Frequency: 34
+   Pattern: cousins → Neutral (97.06%)
+
+66. talented
+   Bias: → Neutral (strength: 0.501)
+   Score: 2.258, p-value: 0.0000
+   Frequency: 90
+   Pattern: talented → Neutral (83.33%)
+
+67. proximity
+   Bias: → Entailment (strength: 0.515)
+   Score: 2.219, p-value: 0.0000
+   Frequency: 73
+   Pattern: proximity → Entailment (84.93%)
+
+68. solid
+   Bias: → Contradiction (strength: 0.433)
+   Score: 2.210, p-value: 0.0000
+   Frequency: 163
+   Pattern: solid → Contradiction (76.69%)
+
+69. champion
+   Bias: → Neutral (strength: 0.554)
+   Score: 2.210, p-value: 0.0000
+   Frequency: 53
+   Pattern: champion → Neutral (88.68%)
+
+70. finals
+   Bias: → Neutral (strength: 0.497)
+   Score: 2.194, p-value: 0.0000
+   Frequency: 82
+   Pattern: finals → Neutral (82.93%)
+
+71. spaceship
+   Bias: → Contradiction (strength: 0.504)
+   Score: 2.178, p-value: 0.0000
+   Frequency: 74
+   Pattern: spaceship → Contradiction (83.78%)
+
+72. weekend
+   Bias: → Neutral (strength: 0.481)
+   Score: 2.173, p-value: 0.0000
+   Frequency: 91
+   Pattern: weekend → Neutral (81.32%)
+
+73. shaven
+   Bias: → Contradiction (strength: 0.473)
+   Score: 2.172, p-value: 0.0000
+   Frequency: 98
+   Pattern: shaven → Contradiction (80.61%)
+
+74. kittens
+   Bias: → Contradiction (strength: 0.492)
+   Score: 2.160, p-value: 0.0000
+   Frequency: 80
+   Pattern: kittens → Contradiction (82.50%)
+
+75. beds
+   Bias: → Contradiction (strength: 0.415)
+   Score: 2.156, p-value: 0.0000
+   Frequency: 179
+   Pattern: beds → Contradiction (74.86%)
+
+76. biggest
+   Bias: → Neutral (strength: 0.538)
+   Score: 2.155, p-value: 0.0000
+   Frequency: 54
+   Pattern: biggest → Neutral (87.04%)
+
+77. hated
+   Bias: → Contradiction (strength: 0.588)
+   Score: 2.153, p-value: 0.0000
+   Frequency: 38
+   Pattern: hated → Contradiction (92.11%)
+
+78. noone
+   Bias: → Contradiction (strength: 0.667)
+   Score: 2.146, p-value: 0.0000
+   Frequency: 24
+   Pattern: noone → Contradiction (100.00%)
+
+79. lions
+   Bias: → Contradiction (strength: 0.606)
+   Score: 2.137, p-value: 0.0000
+   Frequency: 33
+   Pattern: lions → Contradiction (93.94%)
+
+80. drowning
+   Bias: → Contradiction (strength: 0.431)
+   Score: 2.132, p-value: 0.0000
+   Frequency: 140
+   Pattern: drowning → Contradiction (76.43%)
+
+81. planning
+   Bias: → Neutral (strength: 0.413)
+   Score: 2.120, p-value: 0.0000
+   Frequency: 169
+   Pattern: planning → Neutral (74.56%)
+
+82. eve
+   Bias: → Neutral (strength: 0.567)
+   Score: 2.107, p-value: 0.0000
+   Frequency: 40
+   Pattern: eve → Neutral (90.00%)
+
+83. reunion
+   Bias: → Neutral (strength: 0.433)
+   Score: 2.104, p-value: 0.0000
+   Frequency: 128
+   Pattern: reunion → Neutral (76.56%)
+
+84. title
+   Bias: → Neutral (strength: 0.530)
+   Score: 2.094, p-value: 0.0000
+   Frequency: 51
+   Pattern: title → Neutral (86.27%)
+
+85. annual
+   Bias: → Neutral (strength: 0.467)
+   Score: 2.082, p-value: 0.0000
+   Frequency: 85
+   Pattern: annual → Neutral (80.00%)
+
+86. earn
+   Bias: → Neutral (strength: 0.484)
+   Score: 2.071, p-value: 0.0000
+   Frequency: 71
+   Pattern: earn → Neutral (81.69%)
+
+87. week
+   Bias: → Neutral (strength: 0.451)
+   Score: 2.067, p-value: 0.0000
+   Frequency: 97
+   Pattern: week → Neutral (78.35%)
+
+88. jello
+   Bias: → Contradiction (strength: 0.600)
+   Score: 2.060, p-value: 0.0000
+   Frequency: 30
+   Pattern: jello → Contradiction (93.33%)
+
+89. hired
+   Bias: → Neutral (strength: 0.562)
+   Score: 2.059, p-value: 0.0000
+   Frequency: 38
+   Pattern: hired → Neutral (89.47%)
+
+90. zombies
+   Bias: → Contradiction (strength: 0.460)
+   Score: 2.058, p-value: 0.0000
+   Frequency: 87
+   Pattern: zombies → Contradiction (79.31%)
+
+91. everybody
+   Bias: → Contradiction (strength: 0.418)
+   Score: 2.049, p-value: 0.0000
+   Frequency: 133
+   Pattern: everybody → Contradiction (75.19%)
+
+92. belong
+   Bias: → Neutral (strength: 0.513)
+   Score: 2.039, p-value: 0.0000
+   Frequency: 52
+   Pattern: belong → Neutral (84.62%)
+
+93. monkeys
+   Bias: → Contradiction (strength: 0.485)
+   Score: 2.038, p-value: 0.0000
+   Frequency: 66
+   Pattern: monkeys → Contradiction (81.82%)
+
+94. none
+   Bias: → Contradiction (strength: 0.497)
+   Score: 2.035, p-value: 0.0000
+   Frequency: 59
+   Pattern: none → Contradiction (83.05%)
+
+95. thanksgiving
+   Bias: → Neutral (strength: 0.479)
+   Score: 2.035, p-value: 0.0000
+   Frequency: 69
+   Pattern: thanksgiving → Neutral (81.16%)
+
+96. later
+   Bias: → Neutral (strength: 0.444)
+   Score: 2.022, p-value: 0.0000
+   Frequency: 94
+   Pattern: later → Neutral (77.66%)
+
+97. robbing
+   Bias: → Contradiction (strength: 0.494)
+   Score: 2.015, p-value: 0.0000
+   Frequency: 58
+   Pattern: robbing → Contradiction (82.76%)
+
+98. weekly
+   Bias: → Neutral (strength: 0.626)
+   Score: 2.014, p-value: 0.0000
+   Frequency: 24
+   Pattern: weekly → Neutral (95.83%)
+
+99. stayed
+   Bias: → Contradiction (strength: 0.491)
+   Score: 1.994, p-value: 0.0000
+   Frequency: 57
+   Pattern: stayed → Contradiction (82.46%)
+
+100. neighbor
+   Bias: → Neutral (strength: 0.436)
+   Score: 1.989, p-value: 0.0000
+   Frequency: 95
+   Pattern: neighbor → Neutral (76.84%)
+
+101. awareness
+   Bias: → Neutral (strength: 0.539)
+   Score: 1.989, p-value: 0.0000
+   Frequency: 39
+   Pattern: awareness → Neutral (87.18%)
+
+102. recess
+   Bias: → Neutral (strength: 0.422)
+   Score: 1.987, p-value: 0.0000
+   Frequency: 110
+   Pattern: recess → Neutral (75.45%)
+
+103. trout
+   Bias: → Neutral (strength: 0.498)
+   Score: 1.985, p-value: 0.0000
+   Frequency: 53
+   Pattern: trout → Neutral (83.02%)
+
+104. taxes
+   Bias: → Contradiction (strength: 0.514)
+   Score: 1.980, p-value: 0.0000
+   Frequency: 46
+   Pattern: taxes → Contradiction (84.78%)
+
+105. taco
+   Bias: → Contradiction (strength: 0.451)
+   Score: 1.978, p-value: 0.0000
+   Frequency: 79
+   Pattern: taco → Contradiction (78.48%)
+
+106. colorado
+   Bias: → Neutral (strength: 0.571)
+   Score: 1.977, p-value: 0.0000
+   Frequency: 31
+   Pattern: colorado → Neutral (90.32%)
+
+107. nervous
+   Bias: → Neutral (strength: 0.411)
+   Score: 1.975, p-value: 0.0000
+   Frequency: 121
+   Pattern: nervous → Neutral (74.38%)
+
+108. mammals
+   Bias: → Entailment (strength: 0.569)
+   Score: 1.973, p-value: 0.0000
+   Frequency: 31
+   Pattern: mammals → Entailment (90.32%)
+
+109. lazily
+   Bias: → Contradiction (strength: 0.503)
+   Score: 1.969, p-value: 0.0000
+   Frequency: 49
+   Pattern: lazily → Contradiction (83.67%)
+
+110. husbands
+   Bias: → Neutral (strength: 0.536)
+   Score: 1.963, p-value: 0.0000
+   Frequency: 38
+   Pattern: husbands → Neutral (86.84%)
+
+111. cheetos
+   Bias: → Contradiction (strength: 0.667)
+   Score: 1.963, p-value: 0.0000
+   Frequency: 18
+   Pattern: cheetos → Contradiction (100.00%)
+
+112. facebook
+   Bias: → Neutral (strength: 0.512)
+   Score: 1.959, p-value: 0.0000
+   Frequency: 45
+   Pattern: facebook → Neutral (84.44%)
+
+113. wanted
+   Bias: → Neutral (strength: 0.437)
+   Score: 1.959, p-value: 0.0000
+   Frequency: 87
+   Pattern: wanted → Neutral (77.01%)
+
+114. treasure
+   Bias: → Neutral (strength: 0.434)
+   Score: 1.958, p-value: 0.0000
+   Frequency: 90
+   Pattern: treasure → Neutral (76.67%)
+
+115. cocoa
+   Bias: → Contradiction (strength: 0.511)
+   Score: 1.956, p-value: 0.0000
+   Frequency: 45
+   Pattern: cocoa → Contradiction (84.44%)
+
+116. highest
+   Bias: → Neutral (strength: 0.567)
+   Score: 1.948, p-value: 0.0000
+   Frequency: 30
+   Pattern: highest → Neutral (90.00%)
+
+117. liked
+   Bias: → Neutral (strength: 0.521)
+   Score: 1.947, p-value: 0.0000
+   Frequency: 41
+   Pattern: liked → Neutral (85.37%)
+
+118. smashes
+   Bias: → Contradiction (strength: 0.590)
+   Score: 1.943, p-value: 0.0000
+   Frequency: 26
+   Pattern: smashes → Contradiction (92.31%)
+
+119. frowns
+   Bias: → Contradiction (strength: 0.438)
+   Score: 1.939, p-value: 0.0000
+   Frequency: 83
+   Pattern: frowns → Contradiction (77.11%)
+
+120. embarrassed
+   Bias: → Neutral (strength: 0.667)
+   Score: 1.929, p-value: 0.0000
+   Frequency: 17
+   Pattern: embarrassed → Neutral (100.00%)
+
+121. flirting
+   Bias: → Neutral (strength: 0.474)
+   Score: 1.926, p-value: 0.0000
+   Frequency: 57
+   Pattern: flirting → Neutral (80.70%)
+
+122. sharks
+   Bias: → Contradiction (strength: 0.439)
+   Score: 1.922, p-value: 0.0000
+   Frequency: 79
+   Pattern: sharks → Contradiction (77.22%)
+
+123. bet
+   Bias: → Neutral (strength: 0.461)
+   Score: 1.917, p-value: 0.0000
+   Frequency: 63
+   Pattern: bet → Neutral (79.37%)
+
+124. championships
+   Bias: → Neutral (strength: 0.587)
+   Score: 1.914, p-value: 0.0000
+   Frequency: 25
+   Pattern: championships → Neutral (92.00%)
+
+125. friday
+   Bias: → Neutral (strength: 0.479)
+   Score: 1.909, p-value: 0.0000
+   Frequency: 53
+   Pattern: friday → Neutral (81.13%)
+
+126. told
+   Bias: → Neutral (strength: 0.423)
+   Score: 1.908, p-value: 0.0000
+   Frequency: 90
+   Pattern: told → Neutral (75.56%)
+
+127. deal
+   Bias: → Neutral (strength: 0.437)
+   Score: 1.907, p-value: 0.0000
+   Frequency: 78
+   Pattern: deal → Neutral (76.92%)
+
+128. mice
+   Bias: → Contradiction (strength: 0.504)
+   Score: 1.906, p-value: 0.0000
+   Frequency: 43
+   Pattern: mice → Contradiction (83.72%)
+
+129. considering
+   Bias: → Neutral (strength: 0.513)
+   Score: 1.894, p-value: 0.0000
+   Frequency: 39
+   Pattern: considering → Neutral (84.62%)
+
+130. rival
+   Bias: → Neutral (strength: 0.415)
+   Score: 1.893, p-value: 0.0000
+   Frequency: 95
+   Pattern: rival → Neutral (74.74%)
+
+131. refuses
+   Bias: → Contradiction (strength: 0.513)
+   Score: 1.891, p-value: 0.0000
+   Frequency: 39
+   Pattern: refuses → Contradiction (84.62%)
+
+132. robs
+   Bias: → Contradiction (strength: 0.667)
+   Score: 1.888, p-value: 0.0000
+   Frequency: 16
+   Pattern: robs → Contradiction (100.00%)
+
+133. stabbing
+   Bias: → Contradiction (strength: 0.667)
+   Score: 1.888, p-value: 0.0000
+   Frequency: 16
+   Pattern: stabbing → Contradiction (100.00%)
+
+134. dare
+   Bias: → Neutral (strength: 0.560)
+   Score: 1.886, p-value: 0.0000
+   Frequency: 28
+   Pattern: dare → Neutral (89.29%)
+
+135. photoshoot
+   Bias: → Neutral (strength: 0.475)
+   Score: 1.886, p-value: 0.0000
+   Frequency: 52
+   Pattern: photoshoot → Neutral (80.77%)
+
+136. kennel
+   Bias: → Contradiction (strength: 0.474)
+   Score: 1.883, p-value: 0.0000
+   Frequency: 52
+   Pattern: kennel → Contradiction (80.77%)
+
+137. bvoy
+   Bias: → Entailment (strength: 0.616)
+   Score: 1.876, p-value: 0.0000
+   Frequency: 20
+   Pattern: bvoy → Entailment (95.00%)
+
+138. rivals
+   Bias: → Neutral (strength: 0.415)
+   Score: 1.875, p-value: 0.0000
+   Frequency: 91
+   Pattern: rivals → Neutral (74.73%)
+
+139. thirsty
+   Bias: → Neutral (strength: 0.423)
+   Score: 1.871, p-value: 0.0000
+   Frequency: 82
+   Pattern: thirsty → Neutral (75.61%)
+
+140. windowless
+   Bias: → Contradiction (strength: 0.509)
+   Score: 1.863, p-value: 0.0000
+   Frequency: 38
+   Pattern: windowless → Contradiction (84.21%)
+
+141. unicorn
+   Bias: → Contradiction (strength: 0.538)
+   Score: 1.863, p-value: 0.0000
+   Frequency: 31
+   Pattern: unicorn → Contradiction (87.10%)
+
+142. canine
+   Bias: → Entailment (strength: 0.408)
+   Score: 1.854, p-value: 0.0000
+   Frequency: 93
+   Pattern: canine → Entailment (74.19%)
+
+143. audition
+   Bias: → Neutral (strength: 0.556)
+   Score: 1.853, p-value: 0.0000
+   Frequency: 27
+   Pattern: audition → Neutral (88.89%)
+
+144. destroying
+   Bias: → Contradiction (strength: 0.456)
+   Score: 1.852, p-value: 0.0000
+   Frequency: 57
+   Pattern: destroying → Contradiction (78.95%)
+
+145. rooms
+   Bias: → Contradiction (strength: 0.485)
+   Score: 1.845, p-value: 0.0000
+   Frequency: 44
+   Pattern: rooms → Contradiction (81.82%)
+
+146. lover
+   Bias: → Neutral (strength: 0.476)
+   Score: 1.842, p-value: 0.0000
+   Frequency: 47
+   Pattern: lover → Neutral (80.85%)
+
+147. contacts
+   Bias: → Contradiction (strength: 0.580)
+   Score: 1.842, p-value: 0.0000
+   Frequency: 23
+   Pattern: contacts → Contradiction (91.30%)
+
+148. shortcut
+   Bias: → Neutral (strength: 0.615)
+   Score: 1.841, p-value: 0.0000
+   Frequency: 19
+   Pattern: shortcut → Neutral (94.74%)
+
+149. experienced
+   Bias: → Neutral (strength: 0.428)
+   Score: 1.830, p-value: 0.0000
+   Frequency: 71
+   Pattern: experienced → Neutral (76.06%)
+
+150. slept
+   Bias: → Contradiction (strength: 0.492)
+   Score: 1.825, p-value: 0.0000
+   Frequency: 40
+   Pattern: slept → Contradiction (82.50%)
+
+151. consuming
+   Bias: → Entailment (strength: 0.446)
+   Score: 1.825, p-value: 0.0000
+   Frequency: 59
+   Pattern: consuming → Entailment (77.97%)
+
+152. neighbors
+   Bias: → Neutral (strength: 0.406)
+   Score: 1.822, p-value: 0.0000
+   Frequency: 88
+   Pattern: neighbors → Neutral (73.86%)
+
+153. tomorrow
+   Bias: → Neutral (strength: 0.552)
+   Score: 1.819, p-value: 0.0000
+   Frequency: 26
+   Pattern: tomorrow → Neutral (88.46%)
+
+154. aunt
+   Bias: → Neutral (strength: 0.552)
+   Score: 1.819, p-value: 0.0000
+   Frequency: 26
+   Pattern: aunt → Neutral (88.46%)
+
+155. slapping
+   Bias: → Contradiction (strength: 0.551)
+   Score: 1.817, p-value: 0.0000
+   Frequency: 26
+   Pattern: slapping → Contradiction (88.46%)
+
+156. soundly
+   Bias: → Contradiction (strength: 0.471)
+   Score: 1.813, p-value: 0.0000
+   Frequency: 46
+   Pattern: soundly → Contradiction (80.43%)
+
+157. pushups
+   Bias: → Contradiction (strength: 0.576)
+   Score: 1.805, p-value: 0.0000
+   Frequency: 22
+   Pattern: pushups → Contradiction (90.91%)
+
+158. playstation
+   Bias: → Contradiction (strength: 0.576)
+   Score: 1.805, p-value: 0.0000
+   Frequency: 22
+   Pattern: playstation → Contradiction (90.91%)
+
+159. purchased
+   Bias: → Neutral (strength: 0.425)
+   Score: 1.787, p-value: 0.0000
+   Frequency: 66
+   Pattern: purchased → Neutral (75.76%)
+
+160. closet
+   Bias: → Contradiction (strength: 0.420)
+   Score: 1.785, p-value: 0.0000
+   Frequency: 69
+   Pattern: closet → Contradiction (75.36%)
+
+161. wimbledon
+   Bias: → Neutral (strength: 0.547)
+   Score: 1.783, p-value: 0.0000
+   Frequency: 25
+   Pattern: wimbledon → Neutral (88.00%)
+
+162. grandchildren
+   Bias: → Neutral (strength: 0.496)
+   Score: 1.777, p-value: 0.0000
+   Frequency: 35
+   Pattern: grandchildren → Neutral (82.86%)
+
+163. nephew
+   Bias: → Neutral (strength: 0.572)
+   Score: 1.768, p-value: 0.0000
+   Frequency: 21
+   Pattern: nephew → Neutral (90.48%)
+
+164. boyfriends
+   Bias: → Neutral (strength: 0.524)
+   Score: 1.766, p-value: 0.0000
+   Frequency: 28
+   Pattern: boyfriends → Neutral (85.71%)
+
+165. videogames
+   Bias: → Contradiction (strength: 0.571)
+   Score: 1.766, p-value: 0.0000
+   Frequency: 21
+   Pattern: videogames → Contradiction (90.48%)
+
+166. rips
+   Bias: → Contradiction (strength: 0.524)
+   Score: 1.763, p-value: 0.0000
+   Frequency: 28
+   Pattern: rips → Contradiction (85.71%)
+
+167. propose
+   Bias: → Neutral (strength: 0.667)
+   Score: 1.761, p-value: 0.0000
+   Frequency: 13
+   Pattern: propose → Neutral (100.00%)
+
+168. solitaire
+   Bias: → Contradiction (strength: 0.667)
+   Score: 1.759, p-value: 0.0000
+   Frequency: 13
+   Pattern: solitaire → Contradiction (100.00%)
+
+169. devoid
+   Bias: → Contradiction (strength: 0.667)
+   Score: 1.759, p-value: 0.0000
+   Frequency: 13
+   Pattern: devoid → Contradiction (100.00%)
+
+170. wrote
+   Bias: → Neutral (strength: 0.441)
+   Score: 1.759, p-value: 0.0000
+   Frequency: 53
+   Pattern: wrote → Neutral (77.36%)
+
+171. tony
+   Bias: → Neutral (strength: 0.491)
+   Score: 1.745, p-value: 0.0000
+   Frequency: 34
+   Pattern: tony → Neutral (82.35%)
+
+172. gossiping
+   Bias: → Neutral (strength: 0.417)
+   Score: 1.742, p-value: 0.0000
+   Frequency: 64
+   Pattern: gossiping → Neutral (75.00%)
+
+173. tuesday
+   Bias: → Neutral (strength: 0.478)
+   Score: 1.739, p-value: 0.0000
+   Frequency: 37
+   Pattern: tuesday → Neutral (81.08%)
+
+174. smashing
+   Bias: → Contradiction (strength: 0.449)
+   Score: 1.729, p-value: 0.0000
+   Frequency: 46
+   Pattern: smashing → Contradiction (78.26%)
+
+175. yearbook
+   Bias: → Neutral (strength: 0.567)
+   Score: 1.727, p-value: 0.0000
+   Frequency: 20
+   Pattern: yearbook → Neutral (90.00%)
+
+176. damage
+   Bias: → Neutral (strength: 0.410)
+   Score: 1.723, p-value: 0.0000
+   Frequency: 66
+   Pattern: damage → Neutral (74.24%)
+
+177. qualify
+   Bias: → Neutral (strength: 0.605)
+   Score: 1.714, p-value: 0.0000
+   Frequency: 16
+   Pattern: qualify → Neutral (93.75%)
+
+178. lose
+   Bias: → Neutral (strength: 0.422)
+   Score: 1.712, p-value: 0.0000
+   Frequency: 57
+   Pattern: lose → Neutral (75.44%)
+
+179. results
+   Bias: → Neutral (strength: 0.486)
+   Score: 1.712, p-value: 0.0000
+   Frequency: 33
+   Pattern: results → Neutral (81.82%)
+
+180. seductress
+   Bias: → Neutral (strength: 0.667)
+   Score: 1.712, p-value: 0.0000
+   Frequency: 12
+   Pattern: seductress → Neutral (100.00%)
+
+181. hitler
+   Bias: → Contradiction (strength: 0.604)
+   Score: 1.711, p-value: 0.0000
+   Frequency: 16
+   Pattern: hitler → Contradiction (93.75%)
+
+182. streaking
+   Bias: → Contradiction (strength: 0.667)
+   Score: 1.710, p-value: 0.0000
+   Frequency: 12
+   Pattern: streaking → Contradiction (100.00%)
+
+183. walrus
+   Bias: → Contradiction (strength: 0.667)
+   Score: 1.710, p-value: 0.0000
+   Frequency: 12
+   Pattern: walrus → Contradiction (100.00%)
+
+184. atlantic
+   Bias: → Neutral (strength: 0.438)
+   Score: 1.705, p-value: 0.0000
+   Frequency: 48
+   Pattern: atlantic → Neutral (77.08%)
+
+185. divorce
+   Bias: → Contradiction (strength: 0.472)
+   Score: 1.705, p-value: 0.0000
+   Frequency: 36
+   Pattern: divorce → Contradiction (80.56%)
+
+186. bakes
+   Bias: → Contradiction (strength: 0.452)
+   Score: 1.701, p-value: 0.0000
+   Frequency: 42
+   Pattern: bakes → Contradiction (78.57%)
+
+187. nowhere
+   Bias: → Contradiction (strength: 0.412)
+   Score: 1.688, p-value: 0.0000
+   Frequency: 59
+   Pattern: nowhere → Contradiction (74.58%)
+
+188. ceo
+   Bias: → Neutral (strength: 0.562)
+   Score: 1.684, p-value: 0.0000
+   Frequency: 19
+   Pattern: ceo → Neutral (89.47%)
+
+189. previous
+   Bias: → Neutral (strength: 0.562)
+   Score: 1.684, p-value: 0.0000
+   Frequency: 19
+   Pattern: previous → Neutral (89.47%)
+
+190. earlier
+   Bias: → Neutral (strength: 0.448)
+   Score: 1.674, p-value: 0.0000
+   Frequency: 41
+   Pattern: earlier → Neutral (78.05%)
+
+191. revolution
+   Bias: → Contradiction (strength: 0.447)
+   Score: 1.671, p-value: 0.0000
+   Frequency: 41
+   Pattern: revolution → Contradiction (78.05%)
+
+192. planet
+   Bias: → Contradiction (strength: 0.456)
+   Score: 1.671, p-value: 0.0000
+   Frequency: 38
+   Pattern: planet → Contradiction (78.95%)
+
+193. sitted
+   Bias: → Entailment (strength: 0.466)
+   Score: 1.670, p-value: 0.0000
+   Frequency: 35
+   Pattern: sitted → Entailment (80.00%)
+
+194. memories
+   Bias: → Neutral (strength: 0.601)
+   Score: 1.665, p-value: 0.0000
+   Frequency: 15
+   Pattern: memories → Neutral (93.33%)
+
+195. saturn
+   Bias: → Contradiction (strength: 0.600)
+   Score: 1.663, p-value: 0.0000
+   Frequency: 15
+   Pattern: saturn → Contradiction (93.33%)
+
+196. spotless
+   Bias: → Contradiction (strength: 0.600)
+   Score: 1.663, p-value: 0.0000
+   Frequency: 15
+   Pattern: spotless → Contradiction (93.33%)
+
+197. minutes
+   Bias: → Neutral (strength: 0.413)
+   Score: 1.662, p-value: 0.0000
+   Frequency: 55
+   Pattern: minutes → Neutral (74.55%)
+
+198. dared
+   Bias: → Neutral (strength: 0.667)
+   Score: 1.658, p-value: 0.0000
+   Frequency: 11
+   Pattern: dared → Neutral (100.00%)
+
+199. shitzu
+   Bias: → Neutral (strength: 0.667)
+   Score: 1.658, p-value: 0.0000
+   Frequency: 11
+   Pattern: shitzu → Neutral (100.00%)
+
+200. pluto
+   Bias: → Contradiction (strength: 0.667)
+   Score: 1.656, p-value: 0.0000
+   Frequency: 11
+   Pattern: pluto → Contradiction (100.00%)
+
+201. purring
+   Bias: → Contradiction (strength: 0.667)
+   Score: 1.656, p-value: 0.0000
+   Frequency: 11
+   Pattern: purring → Contradiction (100.00%)
+
+202. idly
+   Bias: → Contradiction (strength: 0.417)
+   Score: 1.654, p-value: 0.0000
+   Frequency: 52
+   Pattern: idly → Contradiction (75.00%)
+
+203. lesbian
+   Bias: → Neutral (strength: 0.507)
+   Score: 1.653, p-value: 0.0000
+   Frequency: 25
+   Pattern: lesbian → Neutral (84.00%)
+
+204. interstate
+   Bias: → Contradiction (strength: 0.488)
+   Score: 1.643, p-value: 0.0000
+   Frequency: 28
+   Pattern: interstate → Contradiction (82.14%)
+
+205. frown
+   Bias: → Contradiction (strength: 0.473)
+   Score: 1.639, p-value: 0.0000
+   Frequency: 31
+   Pattern: frown → Contradiction (80.65%)
+
+206. milking
+   Bias: → Contradiction (strength: 0.461)
+   Score: 1.638, p-value: 0.0000
+   Frequency: 34
+   Pattern: milking → Contradiction (79.41%)
+
+207. babysitter
+   Bias: → Neutral (strength: 0.556)
+   Score: 1.638, p-value: 0.0000
+   Frequency: 18
+   Pattern: babysitter → Neutral (88.89%)
+
+208. bacteria
+   Bias: → Neutral (strength: 0.524)
+   Score: 1.621, p-value: 0.0000
+   Frequency: 21
+   Pattern: bacteria → Neutral (85.71%)
+
+209. niece
+   Bias: → Neutral (strength: 0.524)
+   Score: 1.621, p-value: 0.0000
+   Frequency: 21
+   Pattern: niece → Neutral (85.71%)
+
+210. lesbians
+   Bias: → Neutral (strength: 0.524)
+   Score: 1.621, p-value: 0.0000
+   Frequency: 21
+   Pattern: lesbians → Neutral (85.71%)
+
+211. wives
+   Bias: → Neutral (strength: 0.423)
+   Score: 1.619, p-value: 0.0000
+   Frequency: 45
+   Pattern: wives → Neutral (75.56%)
+
+212. tryouts
+   Bias: → Neutral (strength: 0.596)
+   Score: 1.614, p-value: 0.0000
+   Frequency: 14
+   Pattern: tryouts → Neutral (92.86%)
+
+213. submarine
+   Bias: → Contradiction (strength: 0.428)
+   Score: 1.612, p-value: 0.0000
+   Frequency: 42
+   Pattern: submarine → Contradiction (76.19%)
+
+214. noon
+   Bias: → Contradiction (strength: 0.436)
+   Score: 1.608, p-value: 0.0000
+   Frequency: 39
+   Pattern: noon → Contradiction (76.92%)
+
+215. fundraiser
+   Bias: → Neutral (strength: 0.455)
+   Score: 1.605, p-value: 0.0000
+   Frequency: 33
+   Pattern: fundraiser → Neutral (78.79%)
+
+216. overtime
+   Bias: → Neutral (strength: 0.467)
+   Score: 1.605, p-value: 0.0000
+   Frequency: 30
+   Pattern: overtime → Neutral (80.00%)
+
+217. refusing
+   Bias: → Contradiction (strength: 0.481)
+   Score: 1.604, p-value: 0.0000
+   Frequency: 27
+   Pattern: refusing → Contradiction (81.48%)
+
+218. reminisce
+   Bias: → Neutral (strength: 0.667)
+   Score: 1.600, p-value: 0.0000
+   Frequency: 10
+   Pattern: reminisce → Neutral (100.00%)
+
+219. fiction
+   Bias: → Neutral (strength: 0.667)
+   Score: 1.600, p-value: 0.0000
+   Frequency: 10
+   Pattern: fiction → Neutral (100.00%)
+
+220. valuable
+   Bias: → Neutral (strength: 0.667)
+   Score: 1.600, p-value: 0.0000
+   Frequency: 10
+   Pattern: valuable → Neutral (100.00%)
+
+221. literate
+   Bias: → Entailment (strength: 0.666)
+   Score: 1.597, p-value: 0.0000
+   Frequency: 10
+   Pattern: literate → Entailment (100.00%)
+
+222. den
+   Bias: → Contradiction (strength: 0.549)
+   Score: 1.587, p-value: 0.0000
+   Frequency: 17
+   Pattern: den → Contradiction (88.24%)
+
+223. slaps
+   Bias: → Contradiction (strength: 0.549)
+   Score: 1.587, p-value: 0.0000
+   Frequency: 17
+   Pattern: slaps → Contradiction (88.24%)
+
+224. newest
+   Bias: → Neutral (strength: 0.423)
+   Score: 1.583, p-value: 0.0000
+   Frequency: 41
+   Pattern: newest → Neutral (75.61%)
+
+225. dull
+   Bias: → Contradiction (strength: 0.423)
+   Score: 1.580, p-value: 0.0000
+   Frequency: 41
+   Pattern: dull → Contradiction (75.61%)
+
+226. thieves
+   Bias: → Neutral (strength: 0.517)
+   Score: 1.575, p-value: 0.0000
+   Frequency: 20
+   Pattern: thieves → Neutral (85.00%)
+
+227. faster
+   Bias: → Neutral (strength: 0.402)
+   Score: 1.573, p-value: 0.0000
+   Frequency: 49
+   Pattern: faster → Neutral (73.47%)
+
+228. grew
+   Bias: → Neutral (strength: 0.449)
+   Score: 1.568, p-value: 0.0000
+   Frequency: 32
+   Pattern: grew → Neutral (78.12%)
+
+229. fastest
+   Bias: → Neutral (strength: 0.493)
+   Score: 1.568, p-value: 0.0000
+   Frequency: 23
+   Pattern: fastest → Neutral (82.61%)
+
+230. nuclear
+   Bias: → Contradiction (strength: 0.493)
+   Score: 1.566, p-value: 0.0000
+   Frequency: 23
+   Pattern: nuclear → Contradiction (82.61%)
+
+231. unemployed
+   Bias: → Contradiction (strength: 0.493)
+   Score: 1.566, p-value: 0.0000
+   Frequency: 23
+   Pattern: unemployed → Contradiction (82.61%)
+
+232. giraffes
+   Bias: → Contradiction (strength: 0.493)
+   Score: 1.566, p-value: 0.0000
+   Frequency: 23
+   Pattern: giraffes → Contradiction (82.61%)
+
+233. cancelled
+   Bias: → Contradiction (strength: 0.460)
+   Score: 1.563, p-value: 0.0000
+   Frequency: 29
+   Pattern: cancelled → Contradiction (79.31%)
+
+234. retreat
+   Bias: → Neutral (strength: 0.590)
+   Score: 1.558, p-value: 0.0000
+   Frequency: 13
+   Pattern: retreat → Neutral (92.31%)
+
+235. gospel
+   Bias: → Neutral (strength: 0.590)
+   Score: 1.558, p-value: 0.0000
+   Frequency: 13
+   Pattern: gospel → Neutral (92.31%)
+
+236. contract
+   Bias: → Neutral (strength: 0.590)
+   Score: 1.558, p-value: 0.0000
+   Frequency: 13
+   Pattern: contract → Neutral (92.31%)
+
+237. candidate
+   Bias: → Neutral (strength: 0.590)
+   Score: 1.558, p-value: 0.0000
+   Frequency: 13
+   Pattern: candidate → Neutral (92.31%)
+
+238. potholes
+   Bias: → Neutral (strength: 0.590)
+   Score: 1.558, p-value: 0.0000
+   Frequency: 13
+   Pattern: potholes → Neutral (92.31%)
+
+239. learned
+   Bias: → Neutral (strength: 0.412)
+   Score: 1.557, p-value: 0.0000
+   Frequency: 43
+   Pattern: learned → Neutral (74.42%)
+
+240. leak
+   Bias: → Neutral (strength: 0.412)
+   Score: 1.557, p-value: 0.0000
+   Frequency: 43
+   Pattern: leak → Neutral (74.42%)
+
+241. appointment
+   Bias: → Neutral (strength: 0.412)
+   Score: 1.557, p-value: 0.0000
+   Frequency: 43
+   Pattern: appointment → Neutral (74.42%)
+
+242. courtroom
+   Bias: → Contradiction (strength: 0.590)
+   Score: 1.556, p-value: 0.0000
+   Frequency: 13
+   Pattern: courtroom → Contradiction (92.31%)
+
+243. annoyed
+   Bias: → Neutral (strength: 0.424)
+   Score: 1.543, p-value: 0.0000
+   Frequency: 37
+   Pattern: annoyed → Neutral (75.68%)
+
+244. tshirt
+   Bias: → Contradiction (strength: 0.423)
+   Score: 1.540, p-value: 0.0000
+   Frequency: 37
+   Pattern: tshirt → Contradiction (75.68%)
+
+245. supposed
+   Bias: → Neutral (strength: 0.542)
+   Score: 1.537, p-value: 0.0000
+   Frequency: 16
+   Pattern: supposed → Neutral (87.50%)
+
+246. booing
+   Bias: → Contradiction (strength: 0.542)
+   Score: 1.534, p-value: 0.0000
+   Frequency: 16
+   Pattern: booing → Contradiction (87.50%)
+
+247. doughnuts
+   Bias: → Contradiction (strength: 0.542)
+   Score: 1.534, p-value: 0.0000
+   Frequency: 16
+   Pattern: doughnuts → Contradiction (87.50%)
+
+248. chainsaws
+   Bias: → Contradiction (strength: 0.542)
+   Score: 1.534, p-value: 0.0000
+   Frequency: 16
+   Pattern: chainsaws → Contradiction (87.50%)
+
+249. researching
+   Bias: → Neutral (strength: 0.509)
+   Score: 1.526, p-value: 0.0000
+   Frequency: 19
+   Pattern: researching → Neutral (84.21%)
+
+250. determine
+   Bias: → Neutral (strength: 0.453)
+   Score: 1.525, p-value: 0.0000
+   Frequency: 28
+   Pattern: determine → Neutral (78.57%)
+
+251. worms
+   Bias: → Contradiction (strength: 0.452)
+   Score: 1.523, p-value: 0.0000
+   Frequency: 28
+   Pattern: worms → Contradiction (78.57%)
+
+252. wolves
+   Bias: → Contradiction (strength: 0.452)
+   Score: 1.523, p-value: 0.0000
+   Frequency: 28
+   Pattern: wolves → Contradiction (78.57%)
+
+253. jealous
+   Bias: → Neutral (strength: 0.486)
+   Score: 1.522, p-value: 0.0000
+   Frequency: 22
+   Pattern: jealous → Neutral (81.82%)
+
+254. monday
+   Bias: → Neutral (strength: 0.486)
+   Score: 1.522, p-value: 0.0000
+   Frequency: 22
+   Pattern: monday → Neutral (81.82%)
+
+255. ferrari
+   Bias: → Contradiction (strength: 0.467)
+   Score: 1.520, p-value: 0.0000
+   Frequency: 25
+   Pattern: ferrari → Contradiction (80.00%)
+
+256. jupiter
+   Bias: → Contradiction (strength: 0.485)
+   Score: 1.520, p-value: 0.0000
+   Frequency: 22
+   Pattern: jupiter → Contradiction (81.82%)
+
+257. ouside
+   Bias: → Entailment (strength: 0.484)
+   Score: 1.519, p-value: 0.0000
+   Frequency: 22
+   Pattern: ouside → Entailment (81.82%)
+
+258. documentary
+   Bias: → Neutral (strength: 0.417)
+   Score: 1.507, p-value: 0.0000
+   Frequency: 36
+   Pattern: documentary → Neutral (75.00%)
+
+259. childhood
+   Bias: → Neutral (strength: 0.417)
+   Score: 1.507, p-value: 0.0000
+   Frequency: 36
+   Pattern: childhood → Neutral (75.00%)
+
+260. rats
+   Bias: → Contradiction (strength: 0.583)
+   Score: 1.496, p-value: 0.0001
+   Frequency: 12
+   Pattern: rats → Contradiction (91.67%)
+
+261. storming
+   Bias: → Contradiction (strength: 0.583)
+   Score: 1.496, p-value: 0.0001
+   Frequency: 12
+   Pattern: storming → Contradiction (91.67%)
+
+262. hummus
+   Bias: → Contradiction (strength: 0.583)
+   Score: 1.496, p-value: 0.0001
+   Frequency: 12
+   Pattern: hummus → Contradiction (91.67%)
+
+263. babysitting
+   Bias: → Neutral (strength: 0.445)
+   Score: 1.483, p-value: 0.0000
+   Frequency: 27
+   Pattern: babysitting → Neutral (77.78%)
+
+264. volunteering
+   Bias: → Neutral (strength: 0.445)
+   Score: 1.483, p-value: 0.0000
+   Frequency: 27
+   Pattern: volunteering → Neutral (77.78%)
+
+265. successful
+   Bias: → Neutral (strength: 0.445)
+   Score: 1.483, p-value: 0.0000
+   Frequency: 27
+   Pattern: successful → Neutral (77.78%)
+
+266. longest
+   Bias: → Neutral (strength: 0.534)
+   Score: 1.481, p-value: 0.0001
+   Frequency: 15
+   Pattern: longest → Neutral (86.67%)
+
+267. comics
+   Bias: → Neutral (strength: 0.534)
+   Score: 1.481, p-value: 0.0001
+   Frequency: 15
+   Pattern: comics → Neutral (86.67%)
+
+268. tallest
+   Bias: → Neutral (strength: 0.534)
+   Score: 1.481, p-value: 0.0001
+   Frequency: 15
+   Pattern: tallest → Neutral (86.67%)
+
+269. drowns
+   Bias: → Contradiction (strength: 0.533)
+   Score: 1.478, p-value: 0.0001
+   Frequency: 15
+   Pattern: drowns → Contradiction (86.67%)
+
+270. cpr
+   Bias: → Contradiction (strength: 0.533)
+   Score: 1.478, p-value: 0.0001
+   Frequency: 15
+   Pattern: cpr → Contradiction (86.67%)
+
+271. hometown
+   Bias: → Neutral (strength: 0.459)
+   Score: 1.477, p-value: 0.0000
+   Frequency: 24
+   Pattern: hometown → Neutral (79.17%)
+
+272. laser
+   Bias: → Contradiction (strength: 0.458)
+   Score: 1.475, p-value: 0.0000
+   Frequency: 24
+   Pattern: laser → Contradiction (79.17%)
+
+273. hurts
+   Bias: → Neutral (strength: 0.501)
+   Score: 1.474, p-value: 0.0000
+   Frequency: 18
+   Pattern: hurts → Neutral (83.33%)
+
+274. slave
+   Bias: → Neutral (strength: 0.501)
+   Score: 1.474, p-value: 0.0000
+   Frequency: 18
+   Pattern: slave → Neutral (83.33%)
+
+275. proposing
+   Bias: → Neutral (strength: 0.477)
+   Score: 1.474, p-value: 0.0000
+   Frequency: 21
+   Pattern: proposing → Neutral (80.95%)
+
+276. mammal
+   Bias: → Entailment (strength: 0.458)
+   Score: 1.474, p-value: 0.0000
+   Frequency: 24
+   Pattern: mammal → Entailment (79.17%)
+
+277. livingroom
+   Bias: → Contradiction (strength: 0.476)
+   Score: 1.472, p-value: 0.0000
+   Frequency: 21
+   Pattern: livingroom → Contradiction (80.95%)
+
+278. godzilla
+   Bias: → Contradiction (strength: 0.476)
+   Score: 1.472, p-value: 0.0000
+   Frequency: 21
+   Pattern: godzilla → Contradiction (80.95%)
+
+279. motionless
+   Bias: → Contradiction (strength: 0.436)
+   Score: 1.436, p-value: 0.0000
+   Frequency: 26
+   Pattern: motionless → Contradiction (76.92%)
+
+280. cost
+   Bias: → Neutral (strength: 0.576)
+   Score: 1.432, p-value: 0.0002
+   Frequency: 11
+   Pattern: cost → Neutral (90.91%)
+
+281. iraq
+   Bias: → Neutral (strength: 0.576)
+   Score: 1.432, p-value: 0.0002
+   Frequency: 11
+   Pattern: iraq → Neutral (90.91%)
+
+282. stanley
+   Bias: → Neutral (strength: 0.576)
+   Score: 1.432, p-value: 0.0002
+   Frequency: 11
+   Pattern: stanley → Neutral (90.91%)
+
+283. kibble
+   Bias: → Contradiction (strength: 0.576)
+   Score: 1.430, p-value: 0.0003
+   Frequency: 11
+   Pattern: kibble → Contradiction (90.91%)
+
+284. refused
+   Bias: → Contradiction (strength: 0.576)
+   Score: 1.430, p-value: 0.0003
+   Frequency: 11
+   Pattern: refused → Contradiction (90.91%)
+
+285. meowing
+   Bias: → Contradiction (strength: 0.576)
+   Score: 1.430, p-value: 0.0003
+   Frequency: 11
+   Pattern: meowing → Contradiction (90.91%)
+
+286. coma
+   Bias: → Contradiction (strength: 0.576)
+   Score: 1.430, p-value: 0.0003
+   Frequency: 11
+   Pattern: coma → Contradiction (90.91%)
+
+287. prostitute
+   Bias: → Neutral (strength: 0.450)
+   Score: 1.430, p-value: 0.0000
+   Frequency: 23
+   Pattern: prostitute → Neutral (78.26%)
+
+288. saved
+   Bias: → Neutral (strength: 0.450)
+   Score: 1.430, p-value: 0.0000
+   Frequency: 23
+   Pattern: saved → Neutral (78.26%)
+
+289. suspicious
+   Bias: → Neutral (strength: 0.467)
+   Score: 1.423, p-value: 0.0001
+   Frequency: 20
+   Pattern: suspicious → Neutral (80.00%)
+
+290. afford
+   Bias: → Neutral (strength: 0.467)
+   Score: 1.423, p-value: 0.0000
+   Frequency: 20
+   Pattern: afford → Neutral (80.00%)
+
+291. bobsled
+   Bias: → Contradiction (strength: 0.467)
+   Score: 1.420, p-value: 0.0001
+   Frequency: 20
+   Pattern: bobsled → Contradiction (80.00%)
+
+292. soul
+   Bias: → Contradiction (strength: 0.467)
+   Score: 1.420, p-value: 0.0001
+   Frequency: 20
+   Pattern: soul → Contradiction (80.00%)
+
+293. reward
+   Bias: → Neutral (strength: 0.524)
+   Score: 1.420, p-value: 0.0002
+   Frequency: 14
+   Pattern: reward → Neutral (85.71%)
+
+294. egypt
+   Bias: → Neutral (strength: 0.524)
+   Score: 1.420, p-value: 0.0001
+   Frequency: 14
+   Pattern: egypt → Neutral (85.71%)
+
+295. wages
+   Bias: → Neutral (strength: 0.524)
+   Score: 1.420, p-value: 0.0001
+   Frequency: 14
+   Pattern: wages → Neutral (85.71%)
+
+296. motivational
+   Bias: → Neutral (strength: 0.491)
+   Score: 1.419, p-value: 0.0001
+   Frequency: 17
+   Pattern: motivational → Neutral (82.35%)
+
+297. canceled
+   Bias: → Contradiction (strength: 0.524)
+   Score: 1.418, p-value: 0.0001
+   Frequency: 14
+   Pattern: canceled → Contradiction (85.71%)
+
+298. destroys
+   Bias: → Contradiction (strength: 0.408)
+   Score: 1.416, p-value: 0.0000
+   Frequency: 31
+   Pattern: destroys → Contradiction (74.19%)
+
+299. luck
+   Bias: → Neutral (strength: 0.417)
+   Score: 1.405, p-value: 0.0000
+   Frequency: 28
+   Pattern: luck → Neutral (75.00%)
+
+300. weeks
+   Bias: → Neutral (strength: 0.427)
+   Score: 1.392, p-value: 0.0000
+   Frequency: 25
+   Pattern: weeks → Neutral (76.00%)
+
+301. nervously
+   Bias: → Neutral (strength: 0.427)
+   Score: 1.392, p-value: 0.0000
+   Frequency: 25
+   Pattern: nervously → Neutral (76.00%)
+
+302. disease
+   Bias: → Neutral (strength: 0.427)
+   Score: 1.392, p-value: 0.0000
+   Frequency: 25
+   Pattern: disease → Neutral (76.00%)
+
+303. foreman
+   Bias: → Neutral (strength: 0.440)
+   Score: 1.380, p-value: 0.0001
+   Frequency: 22
+   Pattern: foreman → Neutral (77.27%)
+
+304. scotch
+   Bias: → Contradiction (strength: 0.439)
+   Score: 1.377, p-value: 0.0000
+   Frequency: 22
+   Pattern: scotch → Contradiction (77.27%)
+
+305. robots
+   Bias: → Contradiction (strength: 0.439)
+   Score: 1.377, p-value: 0.0001
+   Frequency: 22
+   Pattern: robots → Contradiction (77.27%)
+
+306. auditioning
+   Bias: → Neutral (strength: 0.401)
+   Score: 1.376, p-value: 0.0000
+   Frequency: 30
+   Pattern: auditioning → Neutral (73.33%)
+
+307. ex
+   Bias: → Neutral (strength: 0.457)
+   Score: 1.368, p-value: 0.0001
+   Frequency: 19
+   Pattern: ex → Neutral (78.95%)
+
+308. pitbulls
+   Bias: → Neutral (strength: 0.457)
+   Score: 1.368, p-value: 0.0001
+   Frequency: 19
+   Pattern: pitbulls → Neutral (78.95%)
+
+309. varsity
+   Bias: → Neutral (strength: 0.567)
+   Score: 1.360, p-value: 0.0007
+   Frequency: 10
+   Pattern: varsity → Neutral (90.00%)
+
+310. june
+   Bias: → Neutral (strength: 0.567)
+   Score: 1.360, p-value: 0.0007
+   Frequency: 10
+   Pattern: june → Neutral (90.00%)
+
+311. beginner
+   Bias: → Neutral (strength: 0.567)
+   Score: 1.360, p-value: 0.0007
+   Frequency: 10
+   Pattern: beginner → Neutral (90.00%)
+
+312. cavity
+   Bias: → Neutral (strength: 0.567)
+   Score: 1.360, p-value: 0.0007
+   Frequency: 10
+   Pattern: cavity → Neutral (90.00%)
+
+313. greece
+   Bias: → Neutral (strength: 0.567)
+   Score: 1.360, p-value: 0.0007
+   Frequency: 10
+   Pattern: greece → Neutral (90.00%)
+
+314. pimp
+   Bias: → Neutral (strength: 0.567)
+   Score: 1.360, p-value: 0.0007
+   Frequency: 10
+   Pattern: pimp → Neutral (90.00%)
+
+315. spy
+   Bias: → Neutral (strength: 0.408)
+   Score: 1.360, p-value: 0.0000
+   Frequency: 27
+   Pattern: spy → Neutral (74.07%)
+
+316. reunited
+   Bias: → Neutral (strength: 0.480)
+   Score: 1.359, p-value: 0.0002
+   Frequency: 16
+   Pattern: reunited → Neutral (81.25%)
+
+317. december
+   Bias: → Neutral (strength: 0.480)
+   Score: 1.359, p-value: 0.0002
+   Frequency: 16
+   Pattern: december → Neutral (81.25%)
+
+318. promotion
+   Bias: → Neutral (strength: 0.480)
+   Score: 1.359, p-value: 0.0002
+   Frequency: 16
+   Pattern: promotion → Neutral (81.25%)
+
+319. eagles
+   Bias: → Contradiction (strength: 0.567)
+   Score: 1.359, p-value: 0.0007
+   Frequency: 10
+   Pattern: eagles → Contradiction (90.00%)
+
+320. nebraska
+   Bias: → Contradiction (strength: 0.567)
+   Score: 1.359, p-value: 0.0007
+   Frequency: 10
+   Pattern: nebraska → Contradiction (90.00%)
+
+321. calories
+   Bias: → Entailment (strength: 0.479)
+   Score: 1.356, p-value: 0.0003
+   Frequency: 16
+   Pattern: calories → Entailment (81.25%)
+
+322. committed
+   Bias: → Neutral (strength: 0.513)
+   Score: 1.355, p-value: 0.0004
+   Frequency: 13
+   Pattern: committed → Neutral (84.62%)
+
+323. cousin
+   Bias: → Neutral (strength: 0.513)
+   Score: 1.355, p-value: 0.0004
+   Frequency: 13
+   Pattern: cousin → Neutral (84.62%)
+
+324. televised
+   Bias: → Neutral (strength: 0.513)
+   Score: 1.355, p-value: 0.0004
+   Frequency: 13
+   Pattern: televised → Neutral (84.62%)
+
+325. competion
+   Bias: → Neutral (strength: 0.513)
+   Score: 1.355, p-value: 0.0004
+   Frequency: 13
+   Pattern: competion → Neutral (84.62%)
+
+326. rapping
+   Bias: → Contradiction (strength: 0.513)
+   Score: 1.353, p-value: 0.0005
+   Frequency: 13
+   Pattern: rapping → Contradiction (84.62%)
+
+327. inning
+   Bias: → Neutral (strength: 0.417)
+   Score: 1.343, p-value: 0.0000
+   Frequency: 24
+   Pattern: inning → Neutral (75.00%)
+
+328. replace
+   Bias: → Neutral (strength: 0.429)
+   Score: 1.327, p-value: 0.0002
+   Frequency: 21
+   Pattern: replace → Neutral (76.19%)
+
+329. teething
+   Bias: → Neutral (strength: 0.429)
+   Score: 1.327, p-value: 0.0002
+   Frequency: 21
+   Pattern: teething → Neutral (76.19%)
+
+330. illegally
+   Bias: → Neutral (strength: 0.429)
+   Score: 1.327, p-value: 0.0001
+   Frequency: 21
+   Pattern: illegally → Neutral (76.19%)
+
+331. ignored
+   Bias: → Contradiction (strength: 0.428)
+   Score: 1.324, p-value: 0.0001
+   Frequency: 21
+   Pattern: ignored → Contradiction (76.19%)
+
+332. lucky
+   Bias: → Neutral (strength: 0.445)
+   Score: 1.311, p-value: 0.0003
+   Frequency: 18
+   Pattern: lucky → Neutral (77.78%)
+
+333. raked
+   Bias: → Neutral (strength: 0.445)
+   Score: 1.311, p-value: 0.0003
+   Frequency: 18
+   Pattern: raked → Neutral (77.78%)
+
+334. celebrities
+   Bias: → Neutral (strength: 0.445)
+   Score: 1.311, p-value: 0.0003
+   Frequency: 18
+   Pattern: celebrities → Neutral (77.78%)
+
+335. spying
+   Bias: → Neutral (strength: 0.445)
+   Score: 1.311, p-value: 0.0003
+   Frequency: 18
+   Pattern: spying → Neutral (77.78%)
+
+336. playoffs
+   Bias: → Neutral (strength: 0.467)
+   Score: 1.296, p-value: 0.0004
+   Frequency: 15
+   Pattern: playoffs → Neutral (80.00%)
+
+337. detention
+   Bias: → Contradiction (strength: 0.467)
+   Score: 1.294, p-value: 0.0004
+   Frequency: 15
+   Pattern: detention → Contradiction (80.00%)
+
+338. pickles
+   Bias: → Contradiction (strength: 0.467)
+   Score: 1.294, p-value: 0.0006
+   Frequency: 15
+   Pattern: pickles → Contradiction (80.00%)
+
+339. stupid
+   Bias: → Neutral (strength: 0.406)
+   Score: 1.292, p-value: 0.0002
+   Frequency: 23
+   Pattern: stupid → Neutral (73.91%)
+
+340. marco
+   Bias: → Neutral (strength: 0.406)
+   Score: 1.292, p-value: 0.0001
+   Frequency: 23
+   Pattern: marco → Neutral (73.91%)
+
+341. squeaky
+   Bias: → Neutral (strength: 0.501)
+   Score: 1.284, p-value: 0.0009
+   Frequency: 12
+   Pattern: squeaky → Neutral (83.33%)
+
+342. marlboro
+   Bias: → Neutral (strength: 0.501)
+   Score: 1.284, p-value: 0.0011
+   Frequency: 12
+   Pattern: marlboro → Neutral (83.33%)
+
+343. ghosts
+   Bias: → Contradiction (strength: 0.500)
+   Score: 1.282, p-value: 0.0009
+   Frequency: 12
+   Pattern: ghosts → Contradiction (83.33%)
+
+344. waxing
+   Bias: → Contradiction (strength: 0.500)
+   Score: 1.282, p-value: 0.0012
+   Frequency: 12
+   Pattern: waxing → Contradiction (83.33%)
+
+345. cheating
+   Bias: → Neutral (strength: 0.417)
+   Score: 1.271, p-value: 0.0003
+   Frequency: 20
+   Pattern: cheating → Neutral (75.00%)
+
+346. yogurt
+   Bias: → Contradiction (strength: 0.417)
+   Score: 1.268, p-value: 0.0004
+   Frequency: 20
+   Pattern: yogurt → Contradiction (75.00%)
+
+347. donating
+   Bias: → Neutral (strength: 0.432)
+   Score: 1.249, p-value: 0.0008
+   Frequency: 17
+   Pattern: donating → Neutral (76.47%)
+
+348. mississippi
+   Bias: → Neutral (strength: 0.432)
+   Score: 1.249, p-value: 0.0007
+   Frequency: 17
+   Pattern: mississippi → Neutral (76.47%)
+
+349. stomps
+   Bias: → Contradiction (strength: 0.431)
+   Score: 1.246, p-value: 0.0007
+   Frequency: 17
+   Pattern: stomps → Contradiction (76.47%)
+
+350. installed
+   Bias: → Neutral (strength: 0.453)
+   Score: 1.227, p-value: 0.0015
+   Frequency: 14
+   Pattern: installed → Neutral (78.57%)
+
+351. con
+   Bias: → Neutral (strength: 0.453)
+   Score: 1.227, p-value: 0.0010
+   Frequency: 14
+   Pattern: con → Neutral (78.57%)
+
+352. pepperoni
+   Bias: → Neutral (strength: 0.453)
+   Score: 1.227, p-value: 0.0015
+   Frequency: 14
+   Pattern: pepperoni → Neutral (78.57%)
+
+353. glad
+   Bias: → Neutral (strength: 0.453)
+   Score: 1.227, p-value: 0.0015
+   Frequency: 14
+   Pattern: glad → Neutral (78.57%)
+
+354. haven
+   Bias: → Neutral (strength: 0.453)
+   Score: 1.227, p-value: 0.0010
+   Frequency: 14
+   Pattern: haven → Neutral (78.57%)
+
+355. intoxicated
+   Bias: → Neutral (strength: 0.453)
+   Score: 1.227, p-value: 0.0015
+   Frequency: 14
+   Pattern: intoxicated → Neutral (78.57%)
+
+356. headache
+   Bias: → Neutral (strength: 0.453)
+   Score: 1.227, p-value: 0.0015
+   Frequency: 14
+   Pattern: headache → Neutral (78.57%)
+
+357. virus
+   Bias: → Neutral (strength: 0.453)
+   Score: 1.227, p-value: 0.0015
+   Frequency: 14
+   Pattern: virus → Neutral (78.57%)
+
+358. headlines
+   Bias: → Neutral (strength: 0.453)
+   Score: 1.227, p-value: 0.0015
+   Frequency: 14
+   Pattern: headlines → Neutral (78.57%)
+
+359. sill
+   Bias: → Contradiction (strength: 0.452)
+   Score: 1.225, p-value: 0.0015
+   Frequency: 14
+   Pattern: sill → Contradiction (78.57%)
+
+360. nachos
+   Bias: → Contradiction (strength: 0.452)
+   Score: 1.225, p-value: 0.0010
+   Frequency: 14
+   Pattern: nachos → Contradiction (78.57%)
+
+361. miserable
+   Bias: → Contradiction (strength: 0.452)
+   Score: 1.225, p-value: 0.0010
+   Frequency: 14
+   Pattern: miserable → Contradiction (78.57%)
+
+362. becoming
+   Bias: → Neutral (strength: 0.404)
+   Score: 1.211, p-value: 0.0009
+   Frequency: 19
+   Pattern: becoming → Neutral (73.68%)
+
+363. expedition
+   Bias: → Neutral (strength: 0.404)
+   Score: 1.211, p-value: 0.0006
+   Frequency: 19
+   Pattern: expedition → Neutral (73.68%)
+
+364. hostage
+   Bias: → Contradiction (strength: 0.403)
+   Score: 1.208, p-value: 0.0004
+   Frequency: 19
+   Pattern: hostage → Contradiction (73.68%)
+
+365. rabid
+   Bias: → Contradiction (strength: 0.403)
+   Score: 1.208, p-value: 0.0004
+   Frequency: 19
+   Pattern: rabid → Contradiction (73.68%)
+
+366. nudist
+   Bias: → Contradiction (strength: 0.403)
+   Score: 1.208, p-value: 0.0004
+   Frequency: 19
+   Pattern: nudist → Contradiction (73.68%)
+
+367. stripping
+   Bias: → Contradiction (strength: 0.403)
+   Score: 1.208, p-value: 0.0009
+   Frequency: 19
+   Pattern: stripping → Contradiction (73.68%)
+
+368. paralyzed
+   Bias: → Contradiction (strength: 0.403)
+   Score: 1.208, p-value: 0.0007
+   Frequency: 19
+   Pattern: paralyzed → Contradiction (73.68%)
+
+369. unused
+   Bias: → Contradiction (strength: 0.403)
+   Score: 1.208, p-value: 0.0009
+   Frequency: 19
+   Pattern: unused → Contradiction (73.68%)
+
+370. allergic
+   Bias: → Contradiction (strength: 0.403)
+   Score: 1.208, p-value: 0.0004
+   Frequency: 19
+   Pattern: allergic → Contradiction (73.68%)
+
+371. nutcracker
+   Bias: → Neutral (strength: 0.486)
+   Score: 1.206, p-value: 0.0022
+   Frequency: 11
+   Pattern: nutcracker → Neutral (81.82%)
+
+372. estate
+   Bias: → Neutral (strength: 0.486)
+   Score: 1.206, p-value: 0.0029
+   Frequency: 11
+   Pattern: estate → Neutral (81.82%)
+
+373. nikon
+   Bias: → Neutral (strength: 0.486)
+   Score: 1.206, p-value: 0.0029
+   Frequency: 11
+   Pattern: nikon → Neutral (81.82%)
+
+374. awhile
+   Bias: → Neutral (strength: 0.486)
+   Score: 1.206, p-value: 0.0022
+   Frequency: 11
+   Pattern: awhile → Neutral (81.82%)
+
+375. valentines
+   Bias: → Neutral (strength: 0.486)
+   Score: 1.206, p-value: 0.0022
+   Frequency: 11
+   Pattern: valentines → Neutral (81.82%)
+
+376. insane
+   Bias: → Neutral (strength: 0.486)
+   Score: 1.206, p-value: 0.0029
+   Frequency: 11
+   Pattern: insane → Neutral (81.82%)
+
+377. proposal
+   Bias: → Neutral (strength: 0.486)
+   Score: 1.206, p-value: 0.0029
+   Frequency: 11
+   Pattern: proposal → Neutral (81.82%)
+
+378. pinball
+   Bias: → Contradiction (strength: 0.485)
+   Score: 1.205, p-value: 0.0030
+   Frequency: 11
+   Pattern: pinball → Contradiction (81.82%)
+
+379. kfc
+   Bias: → Contradiction (strength: 0.485)
+   Score: 1.205, p-value: 0.0030
+   Frequency: 11
+   Pattern: kfc → Contradiction (81.82%)
+
+380. absolutely
+   Bias: → Contradiction (strength: 0.485)
+   Score: 1.205, p-value: 0.0023
+   Frequency: 11
+   Pattern: absolutely → Contradiction (81.82%)
+
+381. spacesuit
+   Bias: → Contradiction (strength: 0.485)
+   Score: 1.205, p-value: 0.0030
+   Frequency: 11
+   Pattern: spacesuit → Contradiction (81.82%)
+
+382. feminine
+   Bias: → Entailment (strength: 0.484)
+   Score: 1.203, p-value: 0.0030
+   Frequency: 11
+   Pattern: feminine → Entailment (81.82%)
+
+383. outerwear
+   Bias: → Entailment (strength: 0.484)
+   Score: 1.203, p-value: 0.0023
+   Frequency: 11
+   Pattern: outerwear → Entailment (81.82%)
+
+384. eyewear
+   Bias: → Entailment (strength: 0.484)
+   Score: 1.203, p-value: 0.0030
+   Frequency: 11
+   Pattern: eyewear → Entailment (81.82%)
+
+385. flirts
+   Bias: → Neutral (strength: 0.417)
+   Score: 1.182, p-value: 0.0016
+   Frequency: 16
+   Pattern: flirts → Neutral (75.00%)
+
+386. impressed
+   Bias: → Neutral (strength: 0.417)
+   Score: 1.182, p-value: 0.0016
+   Frequency: 16
+   Pattern: impressed → Neutral (75.00%)
+
+387. venus
+   Bias: → Contradiction (strength: 0.417)
+   Score: 1.180, p-value: 0.0009
+   Frequency: 16
+   Pattern: venus → Contradiction (75.00%)
+
+388. corvette
+   Bias: → Contradiction (strength: 0.417)
+   Score: 1.180, p-value: 0.0009
+   Frequency: 16
+   Pattern: corvette → Contradiction (75.00%)
+
+389. anywhere
+   Bias: → Contradiction (strength: 0.417)
+   Score: 1.180, p-value: 0.0016
+   Frequency: 16
+   Pattern: anywhere → Contradiction (75.00%)
+
+390. sober
+   Bias: → Contradiction (strength: 0.417)
+   Score: 1.180, p-value: 0.0009
+   Frequency: 16
+   Pattern: sober → Contradiction (75.00%)
+
+391. vicinity
+   Bias: → Entailment (strength: 0.416)
+   Score: 1.179, p-value: 0.0016
+   Frequency: 16
+   Pattern: vicinity → Entailment (75.00%)
+
+392. reports
+   Bias: → Neutral (strength: 0.437)
+   Score: 1.152, p-value: 0.0036
+   Frequency: 13
+   Pattern: reports → Neutral (76.92%)
+
+393. planned
+   Bias: → Neutral (strength: 0.437)
+   Score: 1.152, p-value: 0.0036
+   Frequency: 13
+   Pattern: planned → Neutral (76.92%)
+
+394. yellowstone
+   Bias: → Neutral (strength: 0.437)
+   Score: 1.152, p-value: 0.0022
+   Frequency: 13
+   Pattern: yellowstone → Neutral (76.92%)
+
+395. illiterate
+   Bias: → Contradiction (strength: 0.436)
+   Score: 1.150, p-value: 0.0037
+   Frequency: 13
+   Pattern: illiterate → Contradiction (76.92%)
+
+396. doggie
+   Bias: → Neutral (strength: 0.467)
+   Score: 1.121, p-value: 0.0054
+   Frequency: 10
+   Pattern: doggie → Neutral (80.00%)
+
+397. google
+   Bias: → Neutral (strength: 0.467)
+   Score: 1.121, p-value: 0.0073
+   Frequency: 10
+   Pattern: google → Neutral (80.00%)
+
+398. committing
+   Bias: → Neutral (strength: 0.467)
+   Score: 1.121, p-value: 0.0054
+   Frequency: 10
+   Pattern: committing → Neutral (80.00%)
+
+399. fiance
+   Bias: → Neutral (strength: 0.467)
+   Score: 1.121, p-value: 0.0054
+   Frequency: 10
+   Pattern: fiance → Neutral (80.00%)
+
+400. mozart
+   Bias: → Neutral (strength: 0.467)
+   Score: 1.121, p-value: 0.0054
+   Frequency: 10
+   Pattern: mozart → Neutral (80.00%)
+
+401. romantically
+   Bias: → Neutral (strength: 0.467)
+   Score: 1.121, p-value: 0.0073
+   Frequency: 10
+   Pattern: romantically → Neutral (80.00%)
+
+402. orleans
+   Bias: → Neutral (strength: 0.467)
+   Score: 1.121, p-value: 0.0073
+   Frequency: 10
+   Pattern: orleans → Neutral (80.00%)
+
+403. thanking
+   Bias: → Neutral (strength: 0.467)
+   Score: 1.121, p-value: 0.0073
+   Frequency: 10
+   Pattern: thanking → Neutral (80.00%)
+
+404. redwood
+   Bias: → Neutral (strength: 0.467)
+   Score: 1.121, p-value: 0.0073
+   Frequency: 10
+   Pattern: redwood → Neutral (80.00%)
+
+405. hookers
+   Bias: → Neutral (strength: 0.467)
+   Score: 1.121, p-value: 0.0073
+   Frequency: 10
+   Pattern: hookers → Neutral (80.00%)
+
+406. competiton
+   Bias: → Neutral (strength: 0.467)
+   Score: 1.121, p-value: 0.0073
+   Frequency: 10
+   Pattern: competiton → Neutral (80.00%)
+
+407. seventeen
+   Bias: → Contradiction (strength: 0.467)
+   Score: 1.119, p-value: 0.0055
+   Frequency: 10
+   Pattern: seventeen → Contradiction (80.00%)
+
+408. sundae
+   Bias: → Contradiction (strength: 0.467)
+   Score: 1.119, p-value: 0.0055
+   Frequency: 10
+   Pattern: sundae → Contradiction (80.00%)
+
+409. golfs
+   Bias: → Contradiction (strength: 0.467)
+   Score: 1.119, p-value: 0.0075
+   Frequency: 10
+   Pattern: golfs → Contradiction (80.00%)
+
+410. poison
+   Bias: → Contradiction (strength: 0.467)
+   Score: 1.119, p-value: 0.0055
+   Frequency: 10
+   Pattern: poison → Contradiction (80.00%)
+
+411. satan
+   Bias: → Contradiction (strength: 0.467)
+   Score: 1.119, p-value: 0.0055
+   Frequency: 10
+   Pattern: satan → Contradiction (80.00%)
+
+412. chugging
+   Bias: → Contradiction (strength: 0.467)
+   Score: 1.119, p-value: 0.0055
+   Frequency: 10
+   Pattern: chugging → Contradiction (80.00%)
+
+413. netflix
+   Bias: → Contradiction (strength: 0.467)
+   Score: 1.119, p-value: 0.0055
+   Frequency: 10
+   Pattern: netflix → Contradiction (80.00%)
+
+414. howls
+   Bias: → Contradiction (strength: 0.467)
+   Score: 1.119, p-value: 0.0075
+   Frequency: 10
+   Pattern: howls → Contradiction (80.00%)
+
+415. chocolates
+   Bias: → Contradiction (strength: 0.467)
+   Score: 1.119, p-value: 0.0075
+   Frequency: 10
+   Pattern: chocolates → Contradiction (80.00%)
+
+416. exerting
+   Bias: → Entailment (strength: 0.466)
+   Score: 1.118, p-value: 0.0076
+   Frequency: 10
+   Pattern: exerting → Entailment (80.00%)
+
+417. tidying
+   Bias: → Entailment (strength: 0.466)
+   Score: 1.118, p-value: 0.0076
+   Frequency: 10
+   Pattern: tidying → Entailment (80.00%)
+
+418. musically
+   Bias: → Entailment (strength: 0.466)
+   Score: 1.118, p-value: 0.0076
+   Frequency: 10
+   Pattern: musically → Entailment (80.00%)
+
+419. fund
+   Bias: → Neutral (strength: 0.401)
+   Score: 1.111, p-value: 0.0044
+   Frequency: 15
+   Pattern: fund → Neutral (73.33%)
+
+420. teases
+   Bias: → Neutral (strength: 0.401)
+   Score: 1.111, p-value: 0.0036
+   Frequency: 15
+   Pattern: teases → Neutral (73.33%)
+
+421. recovering
+   Bias: → Neutral (strength: 0.401)
+   Score: 1.111, p-value: 0.0036
+   Frequency: 15
+   Pattern: recovering → Neutral (73.33%)
+
+422. flirt
+   Bias: → Neutral (strength: 0.401)
+   Score: 1.111, p-value: 0.0036
+   Frequency: 15
+   Pattern: flirt → Neutral (73.33%)
+
+423. romance
+   Bias: → Neutral (strength: 0.401)
+   Score: 1.111, p-value: 0.0036
+   Frequency: 15
+   Pattern: romance → Neutral (73.33%)
+
+424. dizzy
+   Bias: → Neutral (strength: 0.401)
+   Score: 1.111, p-value: 0.0044
+   Frequency: 15
+   Pattern: dizzy → Neutral (73.33%)
+
+425. dumped
+   Bias: → Neutral (strength: 0.417)
+   Score: 1.070, p-value: 0.0085
+   Frequency: 12
+   Pattern: dumped → Neutral (75.00%)
+
+426. grades
+   Bias: → Neutral (strength: 0.417)
+   Score: 1.070, p-value: 0.0051
+   Frequency: 12
+   Pattern: grades → Neutral (75.00%)
+
+427. fido
+   Bias: → Neutral (strength: 0.417)
+   Score: 1.070, p-value: 0.0051
+   Frequency: 12
+   Pattern: fido → Neutral (75.00%)
+
+428. ballad
+   Bias: → Neutral (strength: 0.417)
+   Score: 1.070, p-value: 0.0051
+   Frequency: 12
+   Pattern: ballad → Neutral (75.00%)
+
+429. wednesday
+   Bias: → Neutral (strength: 0.417)
+   Score: 1.070, p-value: 0.0085
+   Frequency: 12
+   Pattern: wednesday → Neutral (75.00%)
+
+430. outcome
+   Bias: → Neutral (strength: 0.417)
+   Score: 1.070, p-value: 0.0085
+   Frequency: 12
+   Pattern: outcome → Neutral (75.00%)
+
+431. incident
+   Bias: → Neutral (strength: 0.417)
+   Score: 1.070, p-value: 0.0085
+   Frequency: 12
+   Pattern: incident → Neutral (75.00%)
+
+432. overnight
+   Bias: → Neutral (strength: 0.417)
+   Score: 1.070, p-value: 0.0085
+   Frequency: 12
+   Pattern: overnight → Neutral (75.00%)
+
+433. heaven
+   Bias: → Neutral (strength: 0.417)
+   Score: 1.070, p-value: 0.0051
+   Frequency: 12
+   Pattern: heaven → Neutral (75.00%)
+
+434. tsunami
+   Bias: → Contradiction (strength: 0.417)
+   Score: 1.068, p-value: 0.0053
+   Frequency: 12
+   Pattern: tsunami → Contradiction (75.00%)
+
+435. astronauts
+   Bias: → Contradiction (strength: 0.417)
+   Score: 1.068, p-value: 0.0087
+   Frequency: 12
+   Pattern: astronauts → Contradiction (75.00%)
+
+436. accessory
+   Bias: → Entailment (strength: 0.416)
+   Score: 1.067, p-value: 0.0088
+   Frequency: 12
+   Pattern: accessory → Entailment (75.00%)
+
+
+============================================================
+Bias Patterns:
+============================================================
+nobody → Contradiction (99.45%)
+sleeping → Contradiction (77.13%)
+cats → Contradiction (91.56%)
+cat → Contradiction (78.88%)
+tv → Contradiction (80.04%)
+nothing → Contradiction (87.69%)
+vacation → Neutral (86.51%)
+winning → Neutral (85.03%)
+date → Neutral (86.28%)
+championship → Neutral (89.34%)
+favorite → Neutral (83.09%)
+joyously → Neutral (96.70%)
+siblings → Neutral (91.06%)
+anything → Contradiction (88.79%)
+impress → Neutral (94.12%)
+mars → Contradiction (96.05%)
+naked → Contradiction (77.32%)
+brothers → Neutral (82.55%)
+sad → Neutral (76.53%)
+owner → Neutral (76.66%)
+frowning → Contradiction (87.04%)
+sisters → Neutral (81.01%)
+quietly → Contradiction (82.59%)
+least → Entailment (80.00%)
+moon → Contradiction (80.18%)
+paid → Neutral (89.51%)
+silent → Contradiction (90.91%)
+charity → Neutral (85.78%)
+famous → Neutral (80.89%)
+alll → Contradiction (100.00%)
+mashed → Contradiction (94.00%)
+husband → Neutral (75.04%)
+win → Neutral (74.47%)
+aliens → Contradiction (91.84%)
+best → Neutral (76.02%)
+belongs → Neutral (90.29%)
+final → Neutral (83.68%)
+july → Neutral (83.00%)
+goldfish → Contradiction (87.60%)
+related → Neutral (80.66%)
+boyfriend → Neutral (81.25%)
+silently → Contradiction (85.71%)
+napping → Contradiction (75.53%)
+upcoming → Neutral (81.91%)
+jacks → Contradiction (84.33%)
+any → Contradiction (74.69%)
+loves → Neutral (76.47%)
+anniversary → Neutral (88.51%)
+honeymoon → Neutral (90.54%)
+movies → Contradiction (81.29%)
+xbox → Contradiction (94.55%)
+plans → Neutral (82.96%)
+important → Neutral (77.04%)
+owns → Neutral (80.92%)
+expert → Neutral (90.62%)
+alien → Contradiction (85.42%)
+dating → Neutral (89.55%)
+playoff → Neutral (100.00%)
+motel → Contradiction (91.07%)
+joke → Neutral (77.07%)
+mute → Contradiction (97.30%)
+4th → Neutral (82.30%)
+bought → Neutral (75.45%)
+silence → Contradiction (83.70%)
+cousins → Neutral (97.06%)
+talented → Neutral (83.33%)
+proximity → Entailment (84.93%)
+solid → Contradiction (76.69%)
+champion → Neutral (88.68%)
+finals → Neutral (82.93%)
+spaceship → Contradiction (83.78%)
+weekend → Neutral (81.32%)
+shaven → Contradiction (80.61%)
+kittens → Contradiction (82.50%)
+beds → Contradiction (74.86%)
+biggest → Neutral (87.04%)
+hated → Contradiction (92.11%)
+noone → Contradiction (100.00%)
+lions → Contradiction (93.94%)
+drowning → Contradiction (76.43%)
+planning → Neutral (74.56%)
+eve → Neutral (90.00%)
+reunion → Neutral (76.56%)
+title → Neutral (86.27%)
+annual → Neutral (80.00%)
+earn → Neutral (81.69%)
+week → Neutral (78.35%)
+jello → Contradiction (93.33%)
+hired → Neutral (89.47%)
+zombies → Contradiction (79.31%)
+everybody → Contradiction (75.19%)
+belong → Neutral (84.62%)
+monkeys → Contradiction (81.82%)
+none → Contradiction (83.05%)
+thanksgiving → Neutral (81.16%)
+later → Neutral (77.66%)
+robbing → Contradiction (82.76%)
+weekly → Neutral (95.83%)
+stayed → Contradiction (82.46%)
+neighbor → Neutral (76.84%)
+awareness → Neutral (87.18%)
+recess → Neutral (75.45%)
+trout → Neutral (83.02%)
+taxes → Contradiction (84.78%)
+taco → Contradiction (78.48%)
+colorado → Neutral (90.32%)
+nervous → Neutral (74.38%)
+mammals → Entailment (90.32%)
+lazily → Contradiction (83.67%)
+husbands → Neutral (86.84%)
+cheetos → Contradiction (100.00%)
+facebook → Neutral (84.44%)
+wanted → Neutral (77.01%)
+treasure → Neutral (76.67%)
+cocoa → Contradiction (84.44%)
+highest → Neutral (90.00%)
+liked → Neutral (85.37%)
+smashes → Contradiction (92.31%)
+frowns → Contradiction (77.11%)
+embarrassed → Neutral (100.00%)
+flirting → Neutral (80.70%)
+sharks → Contradiction (77.22%)
+bet → Neutral (79.37%)
+championships → Neutral (92.00%)
+friday → Neutral (81.13%)
+told → Neutral (75.56%)
+deal → Neutral (76.92%)
+mice → Contradiction (83.72%)
+considering → Neutral (84.62%)
+rival → Neutral (74.74%)
+refuses → Contradiction (84.62%)
+robs → Contradiction (100.00%)
+stabbing → Contradiction (100.00%)
+dare → Neutral (89.29%)
+photoshoot → Neutral (80.77%)
+kennel → Contradiction (80.77%)
+bvoy → Entailment (95.00%)
+rivals → Neutral (74.73%)
+thirsty → Neutral (75.61%)
+windowless → Contradiction (84.21%)
+unicorn → Contradiction (87.10%)
+canine → Entailment (74.19%)
+audition → Neutral (88.89%)
+destroying → Contradiction (78.95%)
+rooms → Contradiction (81.82%)
+lover → Neutral (80.85%)
+contacts → Contradiction (91.30%)
+shortcut → Neutral (94.74%)
+experienced → Neutral (76.06%)
+slept → Contradiction (82.50%)
+consuming → Entailment (77.97%)
+neighbors → Neutral (73.86%)
+tomorrow → Neutral (88.46%)
+aunt → Neutral (88.46%)
+slapping → Contradiction (88.46%)
+soundly → Contradiction (80.43%)
+pushups → Contradiction (90.91%)
+playstation → Contradiction (90.91%)
+purchased → Neutral (75.76%)
+closet → Contradiction (75.36%)
+wimbledon → Neutral (88.00%)
+grandchildren → Neutral (82.86%)
+nephew → Neutral (90.48%)
+boyfriends → Neutral (85.71%)
+videogames → Contradiction (90.48%)
+rips → Contradiction (85.71%)
+propose → Neutral (100.00%)
+solitaire → Contradiction (100.00%)
+devoid → Contradiction (100.00%)
+wrote → Neutral (77.36%)
+tony → Neutral (82.35%)
+gossiping → Neutral (75.00%)
+tuesday → Neutral (81.08%)
+smashing → Contradiction (78.26%)
+yearbook → Neutral (90.00%)
+damage → Neutral (74.24%)
+qualify → Neutral (93.75%)
+lose → Neutral (75.44%)
+results → Neutral (81.82%)
+seductress → Neutral (100.00%)
+hitler → Contradiction (93.75%)
+streaking → Contradiction (100.00%)
+walrus → Contradiction (100.00%)
+atlantic → Neutral (77.08%)
+divorce → Contradiction (80.56%)
+bakes → Contradiction (78.57%)
+nowhere → Contradiction (74.58%)
+ceo → Neutral (89.47%)
+previous → Neutral (89.47%)
+earlier → Neutral (78.05%)
+revolution → Contradiction (78.05%)
+planet → Contradiction (78.95%)
+sitted → Entailment (80.00%)
+memories → Neutral (93.33%)
+saturn → Contradiction (93.33%)
+spotless → Contradiction (93.33%)
+minutes → Neutral (74.55%)
+dared → Neutral (100.00%)
+shitzu → Neutral (100.00%)
+pluto → Contradiction (100.00%)
+purring → Contradiction (100.00%)
+idly → Contradiction (75.00%)
+lesbian → Neutral (84.00%)
+interstate → Contradiction (82.14%)
+frown → Contradiction (80.65%)
+milking → Contradiction (79.41%)
+babysitter → Neutral (88.89%)
+bacteria → Neutral (85.71%)
+niece → Neutral (85.71%)
+lesbians → Neutral (85.71%)
+wives → Neutral (75.56%)
+tryouts → Neutral (92.86%)
+submarine → Contradiction (76.19%)
+noon → Contradiction (76.92%)
+fundraiser → Neutral (78.79%)
+overtime → Neutral (80.00%)
+refusing → Contradiction (81.48%)
+reminisce → Neutral (100.00%)
+fiction → Neutral (100.00%)
+valuable → Neutral (100.00%)
+literate → Entailment (100.00%)
+den → Contradiction (88.24%)
+slaps → Contradiction (88.24%)
+newest → Neutral (75.61%)
+dull → Contradiction (75.61%)
+thieves → Neutral (85.00%)
+faster → Neutral (73.47%)
+grew → Neutral (78.12%)
+fastest → Neutral (82.61%)
+nuclear → Contradiction (82.61%)
+unemployed → Contradiction (82.61%)
+giraffes → Contradiction (82.61%)
+cancelled → Contradiction (79.31%)
+retreat → Neutral (92.31%)
+gospel → Neutral (92.31%)
+contract → Neutral (92.31%)
+candidate → Neutral (92.31%)
+potholes → Neutral (92.31%)
+learned → Neutral (74.42%)
+leak → Neutral (74.42%)
+appointment → Neutral (74.42%)
+courtroom → Contradiction (92.31%)
+annoyed → Neutral (75.68%)
+tshirt → Contradiction (75.68%)
+supposed → Neutral (87.50%)
+booing → Contradiction (87.50%)
+doughnuts → Contradiction (87.50%)
+chainsaws → Contradiction (87.50%)
+researching → Neutral (84.21%)
+determine → Neutral (78.57%)
+worms → Contradiction (78.57%)
+wolves → Contradiction (78.57%)
+jealous → Neutral (81.82%)
+monday → Neutral (81.82%)
+ferrari → Contradiction (80.00%)
+jupiter → Contradiction (81.82%)
+ouside → Entailment (81.82%)
+documentary → Neutral (75.00%)
+childhood → Neutral (75.00%)
+rats → Contradiction (91.67%)
+storming → Contradiction (91.67%)
+hummus → Contradiction (91.67%)
+babysitting → Neutral (77.78%)
+volunteering → Neutral (77.78%)
+successful → Neutral (77.78%)
+longest → Neutral (86.67%)
+comics → Neutral (86.67%)
+tallest → Neutral (86.67%)
+drowns → Contradiction (86.67%)
+cpr → Contradiction (86.67%)
+hometown → Neutral (79.17%)
+laser → Contradiction (79.17%)
+hurts → Neutral (83.33%)
+slave → Neutral (83.33%)
+proposing → Neutral (80.95%)
+mammal → Entailment (79.17%)
+livingroom → Contradiction (80.95%)
+godzilla → Contradiction (80.95%)
+motionless → Contradiction (76.92%)
+cost → Neutral (90.91%)
+iraq → Neutral (90.91%)
+stanley → Neutral (90.91%)
+kibble → Contradiction (90.91%)
+refused → Contradiction (90.91%)
+meowing → Contradiction (90.91%)
+coma → Contradiction (90.91%)
+prostitute → Neutral (78.26%)
+saved → Neutral (78.26%)
+suspicious → Neutral (80.00%)
+afford → Neutral (80.00%)
+bobsled → Contradiction (80.00%)
+soul → Contradiction (80.00%)
+reward → Neutral (85.71%)
+egypt → Neutral (85.71%)
+wages → Neutral (85.71%)
+motivational → Neutral (82.35%)
+canceled → Contradiction (85.71%)
+destroys → Contradiction (74.19%)
+luck → Neutral (75.00%)
+weeks → Neutral (76.00%)
+nervously → Neutral (76.00%)
+disease → Neutral (76.00%)
+foreman → Neutral (77.27%)
+scotch → Contradiction (77.27%)
+robots → Contradiction (77.27%)
+auditioning → Neutral (73.33%)
+ex → Neutral (78.95%)
+pitbulls → Neutral (78.95%)
+varsity → Neutral (90.00%)
+june → Neutral (90.00%)
+beginner → Neutral (90.00%)
+cavity → Neutral (90.00%)
+greece → Neutral (90.00%)
+pimp → Neutral (90.00%)
+spy → Neutral (74.07%)
+reunited → Neutral (81.25%)
+december → Neutral (81.25%)
+promotion → Neutral (81.25%)
+eagles → Contradiction (90.00%)
+nebraska → Contradiction (90.00%)
+calories → Entailment (81.25%)
+committed → Neutral (84.62%)
+cousin → Neutral (84.62%)
+televised → Neutral (84.62%)
+competion → Neutral (84.62%)
+rapping → Contradiction (84.62%)
+inning → Neutral (75.00%)
+replace → Neutral (76.19%)
+teething → Neutral (76.19%)
+illegally → Neutral (76.19%)
+ignored → Contradiction (76.19%)
+lucky → Neutral (77.78%)
+raked → Neutral (77.78%)
+celebrities → Neutral (77.78%)
+spying → Neutral (77.78%)
+playoffs → Neutral (80.00%)
+detention → Contradiction (80.00%)
+pickles → Contradiction (80.00%)
+stupid → Neutral (73.91%)
+marco → Neutral (73.91%)
+squeaky → Neutral (83.33%)
+marlboro → Neutral (83.33%)
+ghosts → Contradiction (83.33%)
+waxing → Contradiction (83.33%)
+cheating → Neutral (75.00%)
+yogurt → Contradiction (75.00%)
+donating → Neutral (76.47%)
+mississippi → Neutral (76.47%)
+stomps → Contradiction (76.47%)
+installed → Neutral (78.57%)
+con → Neutral (78.57%)
+pepperoni → Neutral (78.57%)
+glad → Neutral (78.57%)
+haven → Neutral (78.57%)
+intoxicated → Neutral (78.57%)
+headache → Neutral (78.57%)
+virus → Neutral (78.57%)
+headlines → Neutral (78.57%)
+sill → Contradiction (78.57%)
+nachos → Contradiction (78.57%)
+miserable → Contradiction (78.57%)
+becoming → Neutral (73.68%)
+expedition → Neutral (73.68%)
+hostage → Contradiction (73.68%)
+rabid → Contradiction (73.68%)
+nudist → Contradiction (73.68%)
+stripping → Contradiction (73.68%)
+paralyzed → Contradiction (73.68%)
+unused → Contradiction (73.68%)
+allergic → Contradiction (73.68%)
+nutcracker → Neutral (81.82%)
+estate → Neutral (81.82%)
+nikon → Neutral (81.82%)
+awhile → Neutral (81.82%)
+valentines → Neutral (81.82%)
+insane → Neutral (81.82%)
+proposal → Neutral (81.82%)
+pinball → Contradiction (81.82%)
+kfc → Contradiction (81.82%)
+absolutely → Contradiction (81.82%)
+spacesuit → Contradiction (81.82%)
+feminine → Entailment (81.82%)
+outerwear → Entailment (81.82%)
+eyewear → Entailment (81.82%)
+flirts → Neutral (75.00%)
+impressed → Neutral (75.00%)
+venus → Contradiction (75.00%)
+corvette → Contradiction (75.00%)
+anywhere → Contradiction (75.00%)
+sober → Contradiction (75.00%)
+vicinity → Entailment (75.00%)
+reports → Neutral (76.92%)
+planned → Neutral (76.92%)
+yellowstone → Neutral (76.92%)
+illiterate → Contradiction (76.92%)
+doggie → Neutral (80.00%)
+google → Neutral (80.00%)
+committing → Neutral (80.00%)
+fiance → Neutral (80.00%)
+mozart → Neutral (80.00%)
+romantically → Neutral (80.00%)
+orleans → Neutral (80.00%)
+thanking → Neutral (80.00%)
+redwood → Neutral (80.00%)
+hookers → Neutral (80.00%)
+competiton → Neutral (80.00%)
+seventeen → Contradiction (80.00%)
+sundae → Contradiction (80.00%)
+golfs → Contradiction (80.00%)
+poison → Contradiction (80.00%)
+satan → Contradiction (80.00%)
+chugging → Contradiction (80.00%)
+netflix → Contradiction (80.00%)
+howls → Contradiction (80.00%)
+chocolates → Contradiction (80.00%)
+exerting → Entailment (80.00%)
+tidying → Entailment (80.00%)
+musically → Entailment (80.00%)
+fund → Neutral (73.33%)
+teases → Neutral (73.33%)
+recovering → Neutral (73.33%)
+flirt → Neutral (73.33%)
+romance → Neutral (73.33%)
+dizzy → Neutral (73.33%)
+dumped → Neutral (75.00%)
+grades → Neutral (75.00%)
+fido → Neutral (75.00%)
+ballad → Neutral (75.00%)
+wednesday → Neutral (75.00%)
+outcome → Neutral (75.00%)
+incident → Neutral (75.00%)
+overnight → Neutral (75.00%)
+heaven → Neutral (75.00%)
+tsunami → Contradiction (75.00%)
+astronauts → Contradiction (75.00%)
+accessory → Entailment (75.00%)

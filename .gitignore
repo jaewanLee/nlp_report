@@ -1,0 +1,6 @@
+*.pyc
+output/
+**/checkpoint/
+__pycache__/
+*.jsonl
+*.json
